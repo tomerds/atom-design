@@ -23,7 +23,7 @@ Single self-contained HTML file. Full-viewport slides, presented in-browser (fil
 5. **How it works** — six product capabilities as website-style cards, each with a mini product mock, in two tinted groups: **Grant Discovery** (Automated Profiles, Grant Discovery, Eligibility Checks; pill "Helps grow pipeline") and **Workspace for Stronger Proposals** (Collaborator Identification, Proposal Guides, AI Proposal Review). Sold as one package — never "modules"
 6. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
 7. **Research development workflow** — "Turning research development into impact": VP Research / research office / researchers lanes, four chevron steps each (ported from `Discovery_Impact_Workflow/`)
-8. **Case studies** — three result cards: Memphis (2×), MTSU (+45%), Denver Health (800%)
+8. **Case studies** — three result cards: Nova Southeastern (430× expected ROI, from the NSU 2026 Impact Report), MTSU (+45%), Denver Health (800%)
 9. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
 
 > Slide order is set in the deck (Partners is slide 2, the admin backend is slide 6). The numbered eyebrows in the HTML count the content slides after the cover.
