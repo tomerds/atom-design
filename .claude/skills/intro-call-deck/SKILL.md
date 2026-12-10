@@ -21,7 +21,7 @@ Single self-contained HTML file. Full-viewport slides, presented in-browser (fil
 3. **The challenge** — "Partner institutions described the same four challenges": low faculty adoption, administrative burden, low-precision search, proposal workload (four numbered soft cards)
 4. **A different category** — "a teammate, not a search tool," with a partner quote
 5. **Our approach** — "How Atom addresses each challenge": six-row table (setup, search, weekly alerts, eligibility, proposals, adoption), previous approach vs a highlighted "With Atom" column. Pairs with slide 3
-6. **How it works** — "One platform, from discovery to submission": three numbered soft cards (Grant Discovery / Collaborators / Proposal Development), each listing its capabilities as chips. Sold as one platform; avoid "modules" in slide copy
+6. **How it works** — "**One platform**, from discovery to submission": one tinted panel holding three white columns (Find funding / Build the team / Write the proposal → Grant Discovery / Collaborators / Proposal Development), a numbered 1-2-3 journey track across the top, a skeleton-bar visual per part (ranked grant list, collaborator network, proposal checklist), capability chips, and a base strip "One admin backend for the research office, across all three." Sold as one platform; avoid "modules" in slide copy
 7. **Grant Discovery** — Automated Profiles, Grant Discovery, Eligibility Checks: three cards with mini product mocks; pill "Helps grow pipeline"
 8. **Collaborators** — Collaborator Identification: one wide card, text left, search-results mock right; pill "Builds the teams that win funding"
 9. **Proposal Development** — Proposal Guides, AI Proposal Review: two cards with mocks; pill "Builds the proposals that win funding"
