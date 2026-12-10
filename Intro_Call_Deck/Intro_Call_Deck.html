@@ -13,7 +13,7 @@
     05 Our approach ......... How Atom addresses each challenge: previous approach vs with Atom
     06 How it works ......... One platform panel: journey track + digest / collaborator network / checklist visuals
     07 Grant Discovery ...... Real recommendation card (weekly email) + profiles / semantic search + eligibility / weekly emails
-    08 Collaborators ........ Collaborator Identification (mock)
+    08 Collaborators ........ Team-builder UI (roles read from a call) + AI search / team grant matching / suggested teams
     09 Proposal Development . Proposal Guides, AI Proposal Review (mocks)
     10 The admin backend .... "Atom University" home dashboard (KPIs, team setup, activity charts)
     11 Workflow ............. Research development to impact: VP Research / research office / PIs lanes
@@ -1038,6 +1038,46 @@
     .gd2-item h3 { font-family: var(--font-title); font-weight: 400; font-size: clamp(20px, 1.75vw, 28px); line-height: 1.1; margin: 0; }
     .gd2-item p { font-family: var(--font-body); font-size: clamp(14px, 1.08vw, 17px); line-height: 1.5; color: #333; margin: clamp(6px, 0.6vw, 10px) 0 0; }
 
+    /* Collaborators slide: team builder UI */
+    .tb { --tb-line: #e9e9ec; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; border: 1px solid #e3e3e3; border-radius: 12px; background: #fff; padding: clamp(14px, 1.3vw, 20px); color: #111; }
+    .tb-head { position: relative; padding-right: 110px; }
+    .tb-kicker { font-size: clamp(10px, 0.75vw, 12px); color: #777; }
+    .tb-name { font-family: var(--font-title); font-weight: 400; font-size: clamp(18px, 1.5vw, 24px); line-height: 1.1; margin-top: 3px; letter-spacing: -0.01em; }
+    .tb-sub { font-size: clamp(10px, 0.75vw, 12px); color: #777; margin-top: 4px; line-height: 1.35; }
+    .tb-start { position: absolute; top: 0; right: 0; font-size: clamp(10px, 0.75vw, 12px); font-weight: 600; color: #fff; background: #111827; border-radius: 6px; padding: 6px 10px; }
+    .tb-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; border: 1px solid var(--tb-line); border-radius: 9px; padding: clamp(8px, 0.75vw, 12px) clamp(10px, 0.9vw, 14px); margin-top: clamp(10px, 0.9vw, 14px); }
+    .tb-stats .k { display: block; font-size: clamp(9px, 0.68vw, 11px); color: #888; }
+    .tb-stats .v { display: block; font-size: clamp(11px, 0.85vw, 13px); font-weight: 600; margin-top: 3px; }
+    .tb-bars { display: flex; gap: 3px; margin-top: 5px; }
+    .tb-bars i { display: block; width: 26px; height: 4px; border-radius: 9px; background: #eee; }
+    .tb-bars i.y { background: #f5b52a; } .tb-bars i.g { background: #8a8f98; }
+    .tb-sec { font-size: clamp(11px, 0.9vw, 14px); font-weight: 600; margin: clamp(10px, 1vw, 16px) 0 clamp(6px, 0.6vw, 9px); }
+    .tb-role { border: 1px solid var(--tb-line); border-radius: 9px; padding: clamp(8px, 0.75vw, 12px) clamp(10px, 0.9vw, 14px); }
+    .tb-role + .tb-role { margin-top: 7px; }
+    .tb-role-h { display: flex; align-items: center; gap: 8px; font-size: clamp(11px, 0.85vw, 13px); }
+    .st { font-size: clamp(9px, 0.68vw, 11px); font-weight: 600; border-radius: 99px; padding: 2px 8px; }
+    .st.inv { color: #b7791f; background: #fdf3e1; }
+    .st.sl { color: #333; background: #fff; border: 1px solid #ddd; }
+    .st.op { color: #777; background: #f2f2f2; }
+    .tb-person { display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: clamp(11px, 0.85vw, 13px); }
+    .tb-person > div { flex: 1; line-height: 1.35; }
+    .tb-person .org { display: block; font-size: clamp(10px, 0.75vw, 12px); color: #777; }
+    .tb-av { width: clamp(26px, 2.1vw, 32px); height: clamp(26px, 2.1vw, 32px); border-radius: 50%; overflow: hidden; flex: none; background: #ddd; }
+    .tb-av.sm { width: clamp(20px, 1.6vw, 24px); height: clamp(20px, 1.6vw, 24px); }
+    .tb-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .tb-ext { display: inline-block; font-size: clamp(8px, 0.62vw, 10px); color: #666; border: 1px solid #ddd; border-radius: 5px; padding: 1px 5px; margin-left: 4px; vertical-align: 1px; }
+    .tb-more { display: flex; align-items: center; gap: 5px; font-size: clamp(10px, 0.78vw, 12px); color: #666; margin-top: 8px; }
+    .tb-more svg { width: 12px; height: 12px; }
+    .tb-minis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 6px; }
+    .tb-mini { border: 1px solid var(--tb-line); border-radius: 8px; padding: 7px; }
+    .tb-mini-top { display: flex; align-items: center; gap: 6px; line-height: 1.2; }
+    .tb-mini-top strong { display: block; font-size: clamp(10px, 0.75vw, 12px); }
+    .tb-mini-top span:not(.tb-av) { display: block; font-size: clamp(8px, 0.62vw, 10px); color: #888; }
+    .tb-mini-tags { font-size: clamp(8px, 0.62vw, 10px); color: #777; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .tb-mini-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; }
+    .tb-mini-foot .tb-ext { margin-left: 0; }
+    .tb-btn { font-size: clamp(8px, 0.62vw, 10px); font-weight: 600; border: 1px solid #ddd; border-radius: 5px; padding: 2px 6px; }
+
     /* Admin backend: "Atom University" home dashboard */
     .lead-layout.ad-layout { grid-template-columns: 0.72fr 1.28fr; align-items: center; }
     .ad { background: #f6f6f6; border: 1px solid #ececec; border-radius: 22px; padding: clamp(7px, 0.6vw, 10px); }
@@ -1412,29 +1452,68 @@
   </section>
 
   <!-- 08 Collaborators -->
-  <section class="slide mod" data-slide="8">
+  <section class="slide" data-slide="8">
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
-      <div class="eyebrow">07 <span class="muted">/ How it works</span></div>
-      <div class="mod-head">
-        <h2 class="headline">Collaborators</h2>
-        <span class="pill">Builds the teams that win funding</span>
-      </div>
-      <p class="mod-sub">Find the right co-PIs across institutions.</p>
-      <div class="mod-grid cols-1">
-            <div class="hiw-card wide">
-              <div class="wide-text">
-                <h3>Collaborator Identification</h3>
-                <p class="desc">An AI-matched database for finding the right co-PIs across institutions.</p>
-              </div>
-              <div class="mk">
-                <div class="cb-search"><span>Search</span> Neuroinflammation</div>
-                <div class="cb-row"><span class="cb-av"><img src="img/people/patel.jpg" alt=""></span><div class="cb-id"><strong>Dr. K. Patel</strong><span>Johns Hopkins &middot; PET imaging</span></div><span class="mt">Match</span></div>
-                <div class="cb-row"><span class="cb-av"><img src="img/people/reyes.jpg" alt=""></span><div class="cb-id"><strong>Dr. J. Reyes</strong><span>UCSF &middot; Clinical trials</span></div><span class="mt">Match</span></div>
-                <div class="cb-row"><span class="cb-av"><img src="img/people/tan.jpg" alt=""></span><div class="cb-id"><strong>Dr. M. Tan</strong><span>MIT &middot; Microglia</span></div><span class="mt">Match</span></div>
-                <div class="cb-row"><span class="cb-av"><img src="img/people/w33.jpg" alt=""></span><div class="cb-id"><strong>Dr. A. Okafor</strong><span>Emory &middot; Biostatistics</span></div><span class="mt">Match</span></div>
+      <div class="eyebrow">07 <span class="muted">/ Collaborators</span></div>
+      <h2 class="headline gd-title" style="max-width: none;">Build the team the grant <span class="accent">calls for</span></h2>
+      <div class="gd2">
+        <figure class="gd2-ui">
+          <div class="tb">
+            <div class="tb-head">
+              <div class="tb-kicker">Team &middot; National Institutes of Health</div>
+              <div class="tb-name">Cancer Assay Validation Team</div>
+              <div class="tb-sub">Assay Validation of High Quality Markers for Clinical Studies in Cancer (UH2/UH3)</div>
+              <span class="tb-start">Start Proposal</span>
+            </div>
+            <div class="tb-stats">
+              <div><span class="k">Funder deadline</span><span class="v">Feb 8, 2027</span></div>
+              <div><span class="k">Roles</span><span class="v">1 of 3 roles covered</span><span class="tb-bars"><i class="y"></i><i class="g"></i><i></i></span></div>
+              <div><span class="k">People</span><span class="v">1 on the team</span></div>
+            </div>
+            <div class="tb-sec">Who the grant needs</div>
+            <div class="tb-role">
+              <div class="tb-role-h"><strong>Clinical Laboratory Scientist</strong><span class="st inv">Invited</span></div>
+              <div class="tb-person"><span class="tb-av"><img src="img/people/w68.jpg" alt=""></span><div><strong>Dr. L. Moreno</strong> <span class="tb-ext">External</span><span class="org">UNC Chapel Hill</span></div><span class="st inv">Invited</span></div>
+            </div>
+            <div class="tb-role">
+              <div class="tb-role-h"><strong>Biostatistician</strong><span class="st sl">Shortlisted</span></div>
+              <div class="tb-more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1z" fill="#ff4227"/></svg><span>More people who fit</span></div>
+              <div class="tb-minis">
+                <div class="tb-mini"><div class="tb-mini-top"><span class="tb-av sm"><img src="img/people/m12.jpg" alt=""></span><div><strong>Dr. J. Hart</strong><span>Northeastern</span></div></div><div class="tb-mini-tags">biostatistics &middot; ML</div><div class="tb-mini-foot"><span class="tb-ext">External</span><span class="tb-btn">+ Shortlist</span></div></div>
+                <div class="tb-mini"><div class="tb-mini-top"><span class="tb-av sm"><img src="img/people/m45.jpg" alt=""></span><div><strong>Dr. F. Nouri</strong><span>Northeastern</span></div></div><div class="tb-mini-tags">epidemiology &middot; models</div><div class="tb-mini-foot"><span class="tb-ext">External</span><span class="tb-btn">+ Shortlist</span></div></div>
+                <div class="tb-mini"><div class="tb-mini-top"><span class="tb-av sm"><img src="img/people/tan.jpg" alt=""></span><div><strong>Dr. A. Ding</strong><span>Boston College</span></div></div><div class="tb-mini-tags">survival analysis</div><div class="tb-mini-foot"><span class="tb-ext">External</span><span class="tb-btn">+ Shortlist</span></div></div>
               </div>
             </div>
+            <div class="tb-role last">
+              <div class="tb-role-h"><strong>Medical Oncologist</strong><span class="st op">Open</span></div>
+            </div>
+          </div>
+          <figcaption>A team Atom suggested from an NIH call, with the roles it read from the solicitation.</figcaption>
+        </figure>
+        <div class="gd2-list">
+          <div class="gd2-item">
+            <div class="gd2-num">01</div>
+            <div>
+              <h3>Search inside and outside your institution</h3>
+              <p>Atom&rsquo;s AI search finds faculty at your institution and beyond by what they actually work on, not by job title or keyword.</p>
+            </div>
+          </div>
+          <div class="gd2-item">
+            <div class="gd2-num">02</div>
+            <div>
+              <h3>Teams that find their own grants</h3>
+              <p>Save a team and Atom matches grants to its combined expertise, so you see the calls the group could win together, not just one PI.</p>
+            </div>
+          </div>
+          <div class="gd2-item">
+            <div class="gd2-num">03</div>
+            <div>
+              <h3>A suggested team for every grant</h3>
+              <p>Start from a grant and Atom reads the call, lists the roles it needs, and suggests people who cover the gaps in your team.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
