@@ -982,6 +982,9 @@
     .pv-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .pv-tag { position: absolute; transform: translate(-50%, clamp(22px, 1.9vw, 30px)); font-family: var(--font-body); font-size: clamp(9px, 0.7vw, 11px); font-weight: 600; color: var(--accent); background: #fff; border: 1px solid rgba(255,66,39,0.3); border-radius: 6px; padding: 2px 7px; }
     .pv-doc-head { display: flex; align-items: center; justify-content: space-between; }
+    .pv-doc-t { font-family: var(--font-body); font-weight: 700; font-size: clamp(11px, 0.9vw, 14px); color: var(--text); }
+    .pv-t { font-family: var(--font-body); font-size: clamp(11px, 0.88vw, 13px); color: var(--text); white-space: nowrap; }
+    .pv-t.dim { color: var(--text-muted); }
     .pv-pct { font-family: var(--font-body); font-size: clamp(10px, 0.8vw, 12px); font-weight: 600; color: var(--text-muted); }
     .pv-bar { flex: none; height: 6px; border-radius: 99px; background: #e6e6e6; overflow: hidden; margin-bottom: 4px; }
     .pv-bar i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
@@ -1317,11 +1320,11 @@
             <div class="pl-stage">Write the proposal</div>
             <h3>Proposal Development</h3>
             <div class="pl-viz">
-              <div class="pv-doc-head"><span class="sk w45 dark"></span><span class="pv-pct">2 of 3</span></div>
+              <div class="pv-doc-head"><span class="pv-doc-t">R01 Application Checklist</span><span class="pv-pct">2 of 3</span></div>
               <div class="pv-bar"><i style="width:67%"></i></div>
-              <div class="pv-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sk w70"></span></div>
-              <div class="pv-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sk w55"></span></div>
-<div class="pv-chk rev"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#ff4227" stroke-width="2"/></svg><span class="sk w50"></span><span class="vd rev">Revise</span></div>
+              <div class="pv-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pv-t">Specific Aims</span></div>
+              <div class="pv-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pv-t">Research Strategy</span></div>
+<div class="pv-chk rev"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#ff4227" stroke-width="2"/></svg><span class="pv-t dim">Budget Justification</span><span class="vd rev">Revise</span></div>
             </div>
           </div>
         </div>
