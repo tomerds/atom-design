@@ -18,7 +18,7 @@ Single self-contained HTML file. Full-viewport slides, presented in-browser (fil
 
 1. **Cover** — hero line + co-brand lockup (Atom **x** partner logo) + presenter / date / institution
 2. **Partners** — "Trusted by 80+ research institutions," full-color logo strip + customer quote cards + "and 75+ more"
-3. **Why now** — the squeeze: rising workload, flat budgets, less funding visibility
+3. **The challenge** — "Partner institutions described the same four challenges": low faculty adoption, administrative burden, low-precision search, proposal workload (four numbered soft cards)
 4. **A different category** — "a teammate, not a search tool," with a partner quote
 5. **How it works** — six product capabilities as website-style cards, each with a mini product mock, in two tinted groups: **Grant Discovery** (Automated Profiles, Grant Discovery, Eligibility Checks; pill "Helps grow pipeline") and **Workspace for Stronger Proposals** (Collaborator Identification, Proposal Guides, AI Proposal Review). Sold as one package — never "modules"
 6. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)

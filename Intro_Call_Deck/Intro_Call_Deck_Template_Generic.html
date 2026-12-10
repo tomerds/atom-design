@@ -8,7 +8,7 @@
   Slides (9 total):
     01 Cover ................. Hero line + co-brand lockup (Atom x partner) + presenter / date / institution
     02 Partners ............. Logo strip + customer quotes + "and 75+ more" (80+ institutions)
-    03 Why now .............. The squeeze: rising workload, flat budgets
+    03 The challenge ........ Four challenges partner institutions described
     04 A different category . Teammate, not a search tool (+ partner quote)
     05 How it works ......... Six capabilities in two groups (Grant Discovery / Workspace for Stronger Proposals), mini product mocks
     06 The admin backend .... "Atom University" home dashboard (KPIs, team setup, activity charts)
@@ -544,49 +544,42 @@
     }
     .close-line .contact strong { color: var(--text); font-weight: 500; }
 
-    /* Gap slide: two-column contrast */
-    .contrast {
+    /* Challenge slide: four soft cards */
+    .chal-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: clamp(32px, 3vw, 56px);
-      margin-top: clamp(40px, 4vw, 60px);
+      grid-template-columns: repeat(4, 1fr);
+      gap: clamp(16px, 1.5vw, 24px);
+      margin-top: clamp(40px, 4vw, 64px);
     }
-    .contrast .col {
-      padding: clamp(24px, 2.2vw, 36px);
-      border-radius: 14px;
-      background: var(--bg-alt);
+    .chal {
+      padding: clamp(24px, 2.2vw, 36px) clamp(20px, 1.8vw, 30px);
+      border: 1px solid #e8e8e8;
+      border-radius: 16px;
+      background: var(--bg);
     }
-    .contrast .col.neg { background: var(--bg-alt); }
-    .contrast .col.pos {
-      background: var(--text);
-      color: var(--bg);
-    }
-    .contrast .col .tag {
-      font-family: var(--font-body);
-      font-size: clamp(12px, 0.95vw, 14px);
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      margin-bottom: clamp(12px, 1vw, 18px);
-    }
-    .contrast .col.neg .tag { color: var(--text-muted); }
-    .contrast .col.pos .tag { color: var(--accent); }
-    .contrast .col h3 {
+    .chal-num {
       font-family: var(--font-title);
-      font-size: clamp(26px, 2.4vw, 38px);
+      font-weight: 400;
+      font-size: clamp(30px, 2.6vw, 42px);
+      line-height: 1;
+      color: var(--accent);
+      margin-bottom: clamp(18px, 1.6vw, 26px);
+    }
+    .chal h3 {
+      font-family: var(--font-title);
+      font-weight: 400;
+      font-size: clamp(19px, 1.6vw, 26px);
       line-height: 1.1;
-      margin-bottom: clamp(16px, 1.4vw, 22px);
+      white-space: nowrap;
+      margin: 0 0 clamp(12px, 1vw, 16px);
     }
-    .contrast .col ul { list-style: none; margin: 0; padding: 0; }
-    .contrast .col li {
+    .chal p {
       font-family: var(--font-body);
-      font-size: clamp(16px, 1.25vw, 20px);
-      line-height: 1.4;
-      padding: clamp(8px, 0.7vw, 10px) 0;
-      border-top: 1px solid rgba(107, 107, 107, 0.22);
+      font-size: clamp(15px, 1.15vw, 18px);
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin: 0;
     }
-    .contrast .col.pos li { border-top-color: rgba(255, 255, 255, 0.14); }
-    .contrast .col li:first-child { border-top: none; padding-top: 0; }
 
     /* Case study stats */
     .stat-row {
@@ -1091,32 +1084,34 @@
     </div>
   </section>
 
-  <!-- 03 The gap -->
+  <!-- 03 The challenge -->
   <section class="slide" data-slide="3">
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
-      <div class="eyebrow">02 <span class="muted">/ Why now</span></div>
+      <div class="eyebrow">02 <span class="muted">/ The challenge</span></div>
       <h2 class="headline">
-        The job of research development keeps growing. Your capacity doesn&rsquo;t.
+        Partner institutions described the same four challenges.
       </h2>
-      <div class="contrast">
-        <div class="col neg">
-          <div class="tag">What teams are up against</div>
-          <h3>More to do, same team.</h3>
-          <ul>
-            <li>Budgets are flat or shrinking, and the team isn&rsquo;t growing.</li>
-            <li>The workload keeps climbing: more faculty, more proposals, more compliance.</li>
-            <li>Less visibility into where funding is actually moving.</li>
-          </ul>
+      <div class="chal-grid">
+        <div class="chal">
+          <div class="chal-num">01</div>
+          <h3>Low faculty adoption</h3>
+          <p>Only a small share of researchers used the institutional grant database. Partners on Pivot-RP reported fewer than 10% of researchers active.</p>
         </div>
-        <div class="col pos">
-          <div class="tag">What institutions actually need</div>
-          <h3>Outcomes. Submitted proposals. Awarded dollars.</h3>
-          <ul>
-            <li>More faculty reached, without more staff.</li>
-            <li>Stronger proposals, not just more of them.</li>
-            <li>Capacity that scales with the pipeline.</li>
-          </ul>
+        <div class="chal">
+          <div class="chal-num">02</div>
+          <h3>Administrative burden</h3>
+          <p>Research offices built and maintained faculty profiles by hand and ran searches on faculty&rsquo;s behalf, with limited staff.</p>
+        </div>
+        <div class="chal">
+          <div class="chal-num">03</div>
+          <h3>Low-precision search</h3>
+          <p>Keyword and Boolean searches returned long lists, and weekly alerts were too long for faculty to review.</p>
+        </div>
+        <div class="chal">
+          <div class="chal-num">04</div>
+          <h3>Proposal workload</h3>
+          <p>Every sponsor has its own rules. Teams build checklists and drafts by hand, and one missed requirement can sink an application.</p>
         </div>
       </div>
     </div>
