@@ -1,6 +1,6 @@
 ---
 name: intro-call-deck
-description: Create and personalize the Atom Grants intro / first-call sales deck for a specific prospect institution. Trigger when the user asks to "make an intro deck", "first call deck", "demo deck for [institution]", "customize the intro call deck", "spin up a deck for [University]", or render that deck to PDF. The finalized 8-slide template lives at Intro_Call_Deck/Intro_Call_Deck.html.
+description: Create and personalize the Atom Grants intro / first-call sales deck for a specific prospect institution. Trigger when the user asks to "make an intro deck", "first call deck", "demo deck for [institution]", "customize the intro call deck", "spin up a deck for [University]", or render that deck to PDF. The finalized 9-slide template lives at Intro_Call_Deck/Intro_Call_Deck.html.
 ---
 
 # Intro Call Deck
@@ -14,16 +14,17 @@ The finalized template for Atom Grants' **first-call** deck. This is the deck us
 
 Single self-contained HTML file. Full-viewport slides, presented in-browser (fills whatever window) or exported to a **3:2 (12×8 in) PDF** — a laptop-friendly, less-wide frame. Navigate with arrow keys / Space / click; `f` fullscreen; `#N` deep-links to slide N.
 
-## The 8 slides
+## The 9 slides
 
 1. **Cover** — hero line + co-brand lockup (Atom **x** partner logo) + presenter / date / institution
-2. **Partners** — full-color logo strip + customer quote cards + "and 45+ more"
+2. **Partners** — "Trusted by 80+ research institutions," full-color logo strip + customer quote cards + "and 75+ more"
 3. **Why now** — the squeeze: rising workload, flat budgets, less funding visibility
 4. **A different category** — "a teammate, not a search tool," with a partner quote
-5. **How it works** — six product capabilities as website-style cards, each with a mini product mock (Automated Profiles, Grant Discovery, Eligibility Checks, Collaborator Identification, Proposal Guides, AI Proposal Review). Sold as one package — never "modules"
-6. **The admin backend** — analytics + project-management board + faculty directory (show when leadership is on the call)
-7. **Case study** — University of Memphis, dark slide, quote + stats
-8. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
+5. **How it works** — six product capabilities as website-style cards, each with a mini product mock, in two tinted groups: **Grant Discovery** (Automated Profiles, Grant Discovery, Eligibility Checks; pill "Helps grow pipeline") and **Workspace for Stronger Proposals** (Collaborator Identification, Proposal Guides, AI Proposal Review). Sold as one package — never "modules"
+6. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
+7. **Research development workflow** — "Turning research development into impact": VP Research / research office / researchers lanes, four chevron steps each (ported from `Discovery_Impact_Workflow/`)
+8. **Case studies** — three result cards: Memphis (2×), MTSU (+45%), Denver Health (800%)
+9. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
 
 > Slide order is set in the deck (Partners is slide 2, the admin backend is slide 6). The numbered eyebrows in the HTML count the content slides after the cover.
 

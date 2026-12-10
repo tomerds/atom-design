@@ -5,15 +5,16 @@
   This is NOT the full demo: the in-depth, customized product demo happens
   on call 2, with leadership in the room.
 
-  Slides (8 total):
+  Slides (9 total):
     01 Cover ................. Hero line + co-brand lockup (Atom x partner) + presenter / date / institution
-    02 Partners ............. Logo strip + customer quotes + "and 45+ more"
+    02 Partners ............. Logo strip + customer quotes + "and 75+ more" (80+ institutions)
     03 Why now .............. The squeeze: rising workload, flat budgets
     04 A different category . Teammate, not a search tool (+ partner quote)
-    05 How it works ......... Six product capabilities as website-style cards w/ mini product mocks
-    06 Case study ........... University of Memphis (dark slide)
-    07 The admin backend .... Analytics + project board + faculty directory (shown when leadership joins)
-    08 Next steps & Q&A ..... Steer to the full demo + contact
+    05 How it works ......... Six capabilities in two groups (Grant Discovery / Workspace for Stronger Proposals), mini product mocks
+    06 The admin backend .... "Atom University" home dashboard (KPIs, team setup, activity charts)
+    07 Workflow ............. Research development to impact: VP Research / research office / PIs lanes
+    08 Case studies ......... Memphis, MTSU, Denver Health: three result cards
+    09 Next steps & Q&A ..... Steer to the full demo + contact
 
   PERSONALIZE PER PROSPECT — only the cover and the close slide change.
   Replace these five text tokens (or use the intro-call-deck skill, which does it):
@@ -923,6 +924,89 @@
     .vd.pass { color: #15803d; background: #ecfdf3; }
     .vd.rev { color: var(--accent); background: rgba(255,66,39,0.10); }
 
+    /* How it works: two product groups */
+    .hiw-groups { display: flex; flex-direction: column; gap: clamp(10px, 0.9vw, 14px); margin-top: clamp(4px, 0.5vw, 8px); }
+    .hiw-group { background: var(--bg-alt); border: 1px solid #ececec; border-radius: 22px; padding: clamp(12px, 1.1vw, 18px) clamp(14px, 1.2vw, 20px) clamp(14px, 1.2vw, 20px); }
+    .hiw-ghead { display: flex; align-items: baseline; gap: clamp(10px, 1vw, 16px); margin: 0 clamp(4px, 0.4vw, 8px) clamp(8px, 0.7vw, 11px); }
+    .hiw-ghead h3 { color: var(--accent); font-size: clamp(20px, 1.8vw, 28px); line-height: 1.1; }
+    .hiw-ghead .sub { font-family: var(--font-body); font-size: clamp(13px, 1.05vw, 16px); color: var(--text-muted); }
+    .hiw-ghead .pill { margin-left: auto; align-self: center; font-family: var(--font-body); font-weight: 600; font-size: clamp(11px, 0.9vw, 14px); color: var(--accent); background: rgba(255,66,39,0.10); border-radius: 999px; padding: 5px 14px; white-space: nowrap; }
+    .hiw-group .hiw-grid { margin-top: 0; grid-template-rows: auto; gap: clamp(12px, 1.1vw, 18px); }
+    .hiw-group .hiw-card { padding: clamp(12px, 1.1vw, 18px) clamp(16px, 1.5vw, 26px) clamp(14px, 1.2vw, 20px); }
+    .hiw-group .hiw-card .desc { margin-top: clamp(4px, 0.4vw, 7px); }
+    .hiw-group .mk { margin-top: clamp(8px, 0.7vw, 11px); }
+
+    /* Admin backend: "Atom University" home dashboard */
+    .lead-layout.ad-layout { grid-template-columns: 0.72fr 1.28fr; align-items: center; }
+    .ad { background: #f6f6f6; border: 1px solid #ececec; border-radius: 22px; padding: clamp(7px, 0.6vw, 10px); }
+    .ad-inner { background: #fff; border: 1px solid #ececec; border-radius: 16px; padding: clamp(16px, 1.4vw, 24px); display: flex; flex-direction: column; gap: clamp(10px, 0.9vw, 14px); }
+    .ad-title { font-size: clamp(20px, 1.8vw, 28px); color: var(--text); }
+    .ad-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 0.9vw, 14px) clamp(12px, 1.1vw, 18px); }
+    .ad-kpi { display: flex; align-items: center; gap: clamp(8px, 0.7vw, 11px); min-width: 0; }
+    .ad-ic { width: clamp(30px, 2.4vw, 38px); height: clamp(30px, 2.4vw, 38px); border: 1px solid #ececec; background: #fafafa; border-radius: 9px; display: flex; align-items: center; justify-content: center; flex: none; }
+    .ad-ic svg { width: 50%; height: 50%; }
+    .ad-k { font-family: var(--font-body); font-size: clamp(8px, 0.62vw, 10px); font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); }
+    .ad-v { font-family: var(--font-body); font-size: clamp(10px, 0.82vw, 13px); color: var(--text-muted); line-height: 1.3; margin-top: 2px; }
+    .ad-v b { color: var(--text); font-weight: 500; }
+    .ad-cols { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(10px, 0.9vw, 14px); }
+    .ad-panel { border: 1px solid #ececec; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+    .ad-ph { display: flex; align-items: center; justify-content: space-between; font-family: var(--font-body); font-weight: 500; font-size: clamp(10px, 0.85vw, 13px); color: var(--text); padding: clamp(8px, 0.75vw, 12px) clamp(11px, 1vw, 15px); }
+    .ad-ph span.m { color: var(--text-muted); font-weight: 400; }
+    .ad-ph svg { width: 12px; height: 12px; }
+    .ad-row { display: flex; align-items: center; gap: 8px; border-top: 1px solid #ececec; padding: clamp(6px, 0.6vw, 9px) clamp(11px, 1vw, 15px); font-family: var(--font-body); font-size: clamp(9px, 0.76vw, 12px); color: var(--text-muted); }
+    .ad-row b { color: var(--text); font-weight: 500; margin-right: 3px; }
+    .ad-row .txt { flex: 1; white-space: nowrap; }
+    .ad-avs { display: flex; }
+    .ad-avs { flex: none; }
+    .ad-avs i { font-style: normal; min-width: clamp(21px, 1.7vw, 27px); height: clamp(21px, 1.7vw, 27px); padding: 0 4px; border-radius: 999px; background: #fde3de; color: var(--accent); font-size: clamp(8px, 0.6vw, 10px); letter-spacing: -0.02em; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-left: -5px; box-shadow: 0 0 0 1.5px #fff; }
+    .ad-avs i:first-child { margin-left: 0; }
+    .ad-avs i.n { background: #f2f2f2; color: var(--text-muted); }
+    .ad-act { color: var(--text); font-weight: 500; width: clamp(70px, 6vw, 96px); text-align: right; flex: none; }
+    .ad-big { font-family: var(--font-body); font-size: clamp(10px, 0.85vw, 13px); color: var(--text); padding: 0 clamp(11px, 1vw, 15px); display: flex; align-items: center; gap: 7px; }
+    .ad-big strong { font-size: clamp(18px, 1.6vw, 25px); font-weight: 500; }
+    .ad-up { font-size: clamp(8px, 0.65vw, 10px); font-weight: 600; color: #15803d; background: #ecfdf3; border-radius: 5px; padding: 2px 6px; }
+    .ad-area { margin-top: auto; display: block; width: 100%; height: clamp(60px, 6vw, 100px); }
+    .ad-sparks { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 1.1vw, 18px); padding: 0 clamp(11px, 1vw, 15px) clamp(10px, 0.9vw, 14px); }
+    .ad-sp .l { font-family: var(--font-body); font-size: clamp(9px, 0.72vw, 11px); color: var(--text-muted); }
+    .ad-sp .n { font-family: var(--font-body); font-size: clamp(13px, 1.1vw, 17px); font-weight: 500; color: var(--text); margin: 1px 0 4px; }
+    .ad-sp svg { width: 100%; height: clamp(20px, 1.8vw, 28px); display: block; }
+
+    /* Research development workflow (three lanes) */
+    .wf-head { font-size: clamp(30px, 3vw, 46px); margin-bottom: clamp(14px, 1.3vw, 22px); }
+    .wf-head em { font-style: normal; color: var(--accent); }
+    .wf-lanes { display: flex; flex-direction: column; gap: clamp(10px, 0.9vw, 14px); }
+    .wf-lane { display: grid; grid-template-columns: clamp(200px, 17vw, 290px) 1fr; gap: clamp(12px, 1.1vw, 18px); }
+    .wf-lane + .wf-lane { border-top: 1px solid #e8e8e8; padding-top: clamp(10px, 0.9vw, 14px); }
+    .wf-role { border: 1px solid #e8e8e8; border-radius: 16px; padding: clamp(12px, 1.1vw, 18px) clamp(14px, 1.3vw, 22px); display: flex; flex-direction: column; }
+    .wf-role h3 { font-size: clamp(17px, 1.5vw, 23px); line-height: 1.15; margin-bottom: 5px; }
+    .wf-role p { font-family: var(--font-body); font-size: clamp(12px, 0.95vw, 15px); line-height: 1.4; color: var(--rule-strong); margin: 0; }
+    .wf-role .st { margin-top: auto; padding-top: 10px; font-family: var(--font-body); font-size: clamp(12px, 0.95vw, 15px); line-height: 1.35; font-weight: 700; }
+    .wf-role .st b { color: var(--accent); }
+    .wf-steps { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .wf-step { display: flex; flex-direction: column; min-width: 0; }
+    .wf-chev { height: clamp(44px, 3.8vw, 60px); display: flex; align-items: center; justify-content: center; padding: 0 30px 0 34px; text-align: center; font-family: var(--font-body); font-size: clamp(12px, 1vw, 16px); font-weight: 700; line-height: 1.2; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 50%, calc(100% - 18px) 100%, 0 100%, 18px 50%); margin-right: -14px; }
+    .wf-step:first-child .wf-chev { clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 50%, calc(100% - 18px) 100%, 0 100%); border-radius: 12px 0 0 12px; padding-left: 22px; }
+    .wf-step:nth-child(1) .wf-chev { background: #fff3f1; }
+    .wf-step:nth-child(2) .wf-chev { background: #ffe3de; }
+    .wf-step:nth-child(3) .wf-chev { background: #ffcfc6; }
+    .wf-step:last-child .wf-chev { background: #ffb8ab; margin-right: 0; }
+    .wf-step p { padding: clamp(7px, 0.7vw, 11px) 14px 0 16px; font-family: var(--font-body); font-size: clamp(11px, 0.9vw, 14.5px); line-height: 1.4; color: var(--rule-strong); text-align: center; margin: 0; }
+    .wf-source { margin-top: clamp(10px, 1vw, 16px); font-family: var(--font-body); font-size: clamp(10px, 0.8vw, 12px); color: #8a8a8a; }
+
+    /* Case studies: three partner result cards */
+    .cs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 1.5vw, 26px); margin-top: clamp(24px, 2.4vw, 40px); }
+    .cs3-card { border: 1px solid #e8e8e8; border-radius: 20px; padding: clamp(22px, 2vw, 34px) clamp(18px, 1.7vw, 30px); display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .cs3-logo { height: clamp(46px, 4.2vw, 68px); display: flex; align-items: center; justify-content: center; }
+    .cs3-logo img { max-height: 100%; max-width: clamp(160px, 14vw, 230px); width: auto; object-fit: contain; display: block; }
+    .cs3-logo img.tall { height: 100%; }
+    .cs3-big { font-family: var(--font-title); font-size: clamp(56px, 5.6vw, 96px); line-height: 1; color: var(--accent); margin-top: clamp(18px, 1.8vw, 30px); letter-spacing: -0.02em; }
+    .cs3-desc { font-family: var(--font-body); font-size: clamp(14px, 1.15vw, 18px); line-height: 1.45; color: var(--rule-strong); margin-top: clamp(10px, 1vw, 16px); max-width: 30ch; }
+    .cs3-subs { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; border-top: 1px solid #e8e8e8; margin-top: auto; padding-top: clamp(16px, 1.5vw, 24px); }
+    .cs3-sub .v { font-family: var(--font-title); font-size: clamp(24px, 2.1vw, 34px); line-height: 1.05; color: var(--text); }
+    .cs3-sub .l { font-family: var(--font-body); font-size: clamp(12px, 0.95vw, 15px); line-height: 1.35; color: var(--text-muted); margin-top: 6px; }
+    .cs3-desc + .cs3-subs { margin-top: clamp(18px, 1.8vw, 28px); }
+    .cs3-foot { font-family: var(--font-body); font-size: clamp(12px, 0.95vw, 14px); color: var(--text-muted); margin-top: clamp(14px, 1.3vw, 22px); }
+
     /* Print */
     @media print {
       @page { size: 13.333in 7.5in; margin: 0; }
@@ -980,7 +1064,7 @@
     <div class="content-wrap">
       <div class="eyebrow">01 <span class="muted">/ Partners</span></div>
       <h2 class="headline" style="font-size: clamp(34px, 3.7vw, 54px); max-width: 50ch;">
-        Trusted by 50+ research institutions,<br>from R1 universities to specialized&nbsp;institutes.
+        Trusted by 80+ research institutions,<br>from R1 universities to specialized&nbsp;institutes.
       </h2>
       <div class="logo-row">
         <img src="img/logos/memphis.png" alt="University of Memphis">
@@ -1006,7 +1090,7 @@
           </div>
         </div>
         <div class="qcard more">
-          <div class="mtitle">and 45+ more</div>
+          <div class="mtitle">and 75+ more</div>
           <div class="mlist">Auburn, Kansas State, Franklin &amp; Marshall, Middlebury, Slippery Rock, and dozens of research teams nationwide.</div>
         </div>
       </div>
@@ -1078,109 +1162,116 @@
   <!-- 05 How it works: the six-step workflow -->
   <section class="slide" data-slide="5">
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
-    <div class="content-wrap" style="justify-content: center; margin-top: clamp(16px, 1.6vw, 28px);">
-      <div style="display: flex; align-items: flex-start; gap: clamp(10px, 1vw, 16px); margin-bottom: clamp(8px, 1vw, 16px);">
+    <div class="content-wrap" style="justify-content: center; margin-top: clamp(8px, 0.8vw, 14px);">
+      <div style="display: flex; align-items: flex-start; gap: clamp(10px, 1vw, 16px); margin-bottom: clamp(6px, 0.6vw, 10px);">
         <span class="eyebrow" style="margin: 0; padding-top: 0.5em;">04 <span style="color: var(--rule-soft);">/</span></span>
         <h2 class="headline" style="font-size: clamp(30px, 3vw, 46px);">How it works</h2>
       </div>
-      <div class="hiw-grid">
-
-        <!-- Automated Profiles -->
-        <div class="hiw-card">
-          <h3>Automated Profiles</h3>
-          <p class="desc">Living profiles of every researcher, tailored to their actual work.</p>
-          <div class="mk">
-            <div class="pf-top">
-              <span class="pf-av"><img src="img/people/grace.jpg" alt=""></span>
-              <div class="pf-id"><strong>Dr. Grace Lin</strong><span>Neuroscience &middot; PI</span></div>
-              <span class="pf-dot"></span>
+      <div class="hiw-groups">
+        <div class="hiw-group">
+          <div class="hiw-ghead"><h3>Grant Discovery</h3><span class="sub">Distribute automatically with high relevance</span><span class="pill">Helps grow pipeline</span></div>
+          <div class="hiw-grid">
+            <!-- Automated Profiles -->
+            <div class="hiw-card">
+              <h3>Automated Profiles</h3>
+              <p class="desc">Living profiles of every researcher, tailored to their actual work.</p>
+              <div class="mk">
+                <div class="pf-top">
+                  <span class="pf-av"><img src="img/people/grace.jpg" alt=""></span>
+                  <div class="pf-id"><strong>Dr. Grace Lin</strong><span>Neuroscience &middot; PI</span></div>
+                  <span class="pf-dot"></span>
+                </div>
+                <div class="pf-label">Research focus</div>
+                <div class="pf-tags">
+                  <span class="tg">Neuroinflammation</span>
+                  <span class="tg">Alzheimer&rsquo;s</span>
+                  <span class="tg">PET imaging</span>
+                </div>
+              </div>
             </div>
-            <div class="pf-label">Research focus</div>
-            <div class="pf-tags">
-              <span class="tg">Neuroinflammation</span>
-              <span class="tg">Alzheimer&rsquo;s</span>
-              <span class="tg">PET imaging</span>
+
+            <!-- Grant Discovery -->
+            <div class="hiw-card">
+              <h3>Grant Discovery</h3>
+              <p class="desc">Every PI gets their own weekly digest, ranked to their work, assembled and sent for you. No generic blasts.</p>
+              <div class="mk dg">
+                <div class="mk-head">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="#ff4227" stroke-width="2"/><path d="M4 7.5l8 5.5 8-5.5" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Tuesday digest</span>
+                  <span class="sending"><i></i>Sending</span>
+                </div>
+                <div class="dg-sub">For <strong>Dr. Grace Lin</strong> &middot; 3 picks</div>
+                <div class="row"><span class="ag on">NIH</span><span class="gn">R01 Microglial dynamics</span><span class="pc on">96%</span></div>
+                <div class="dg-foot"><span class="dg-count">412 PIs &middot; individual digests</span><span class="dg-auto">Auto-sent &rarr;</span></div>
+              </div>
+            </div>
+
+            <!-- Eligibility Checks -->
+            <div class="hiw-card">
+              <h3>Eligibility Checks</h3>
+              <p class="desc">Researcher credentials matched to grant eligibility, automatically.</p>
+              <div class="mk">
+                <div class="mk-head">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V5l-8-3z" fill="none" stroke="#ff4227" stroke-width="2"/></svg>
+                  <span>Eligibility match</span>
+                </div>
+                <div class="elig-head"><span>Requirement</span><span>Profile</span></div>
+                <div class="elig-row"><span class="req">Early-stage PI</span><svg class="chk" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="prof">ESI &middot; PhD 2021</span></div>
+                <div class="elig-row"><span class="req">U.S. institution</span><svg class="chk" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="prof">NYU Langone</span></div>
+                <div class="elig-row"><span class="req">Neuro focus</span><svg class="chk" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="prof">Neuroinflamma&hellip;</span></div>
+              </div>
             </div>
           </div>
         </div>
-
-        <!-- Grant Discovery -->
-        <div class="hiw-card">
-          <h3>Grant Discovery</h3>
-          <p class="desc">Every PI gets their own weekly digest, ranked to their work, assembled and sent for you. No generic blasts.</p>
-          <div class="mk dg">
-            <div class="mk-head">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="#ff4227" stroke-width="2"/><path d="M4 7.5l8 5.5 8-5.5" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span>Tuesday digest</span>
-              <span class="sending"><i></i>Sending</span>
+        <div class="hiw-group">
+          <div class="hiw-ghead"><h3>Workspace for Stronger Proposals</h3><span class="sub">Guidance, review, simplification</span><span class="pill">Builds the teams and proposals that win funding</span></div>
+          <div class="hiw-grid">
+            <!-- Collaborator Identification -->
+            <div class="hiw-card">
+              <h3>Collaborator Identification</h3>
+              <p class="desc">An AI-matched database for finding the right co-PIs across institutions.</p>
+              <div class="mk">
+                <div class="cb-search"><span>Search</span> Neuroinflammation</div>
+                <div class="cb-row"><span class="cb-av"><img src="img/people/patel.jpg" alt=""></span><div class="cb-id"><strong>Dr. K. Patel</strong><span>Johns Hopkins &middot; PET imaging</span></div><span class="mt">Match</span></div>
+                <div class="cb-row"><span class="cb-av"><img src="img/people/reyes.jpg" alt=""></span><div class="cb-id"><strong>Dr. J. Reyes</strong><span>UCSF &middot; Clinical trials</span></div><span class="mt">Match</span></div>
+                <div class="cb-row"><span class="cb-av"><img src="img/people/tan.jpg" alt=""></span><div class="cb-id"><strong>Dr. M. Tan</strong><span>MIT &middot; Microglia</span></div><span class="mt">Match</span></div>
+              </div>
             </div>
-            <div class="dg-sub">For <strong>Dr. Grace Lin</strong> &middot; 3 picks</div>
-            <div class="row"><span class="ag on">NIH</span><span class="gn">R01 Microglial dynamics</span><span class="pc on">96%</span></div>
-            <div class="dg-foot"><span class="dg-count">412 PIs &middot; individual digests</span><span class="dg-auto">Auto-sent &rarr;</span></div>
-          </div>
-        </div>
 
-        <!-- Eligibility Checks -->
-        <div class="hiw-card">
-          <h3>Eligibility Checks</h3>
-          <p class="desc">Researcher credentials matched to grant eligibility, automatically.</p>
-          <div class="mk">
-            <div class="mk-head">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V5l-8-3z" fill="none" stroke="#ff4227" stroke-width="2"/></svg>
-              <span>Eligibility match</span>
+            <!-- Proposal Guides -->
+            <div class="hiw-card">
+              <h3>Proposal Guides</h3>
+              <p class="desc">Every RFP turned into a section-by-section application guide.</p>
+              <div class="mk">
+                <div class="mk-head">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l4 4v16H6z" fill="none" stroke="#ff4227" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h5" stroke="#ff4227" stroke-width="2" stroke-linecap="round"/></svg>
+                  <span>R01 Application Guide</span>
+                </div>
+                <div class="gd-item"><span class="gd-dot on"></span><span class="gd-t">Project Description</span><span class="gd-gen">Generating</span></div>
+                <div class="gd-sub">Outline objectives and methodology</div>
+                <div class="gd-sub">Address intellectual merit and impact</div>
+                <div class="gd-item"><span class="gd-dot"></span><span class="gd-t dim">Budget &amp; Justification</span></div>
+                <div class="gd-item"><span class="gd-dot"></span><span class="gd-t dim">Biosketch</span></div>
+              </div>
             </div>
-            <div class="elig-head"><span>Requirement</span><span>Profile</span></div>
-            <div class="elig-row"><span class="req">Early-stage PI</span><svg class="chk" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="prof">ESI &middot; PhD 2021</span></div>
-            <div class="elig-row"><span class="req">U.S. institution</span><svg class="chk" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="prof">NYU Langone</span></div>
-            <div class="elig-row"><span class="req">Neuro focus</span><svg class="chk" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="prof">Neuroinflamma&hellip;</span></div>
-          </div>
-        </div>
 
-        <!-- Collaborator Identification -->
-        <div class="hiw-card">
-          <h3>Collaborator Identification</h3>
-          <p class="desc">An AI-matched database for finding the right co-PIs across institutions.</p>
-          <div class="mk">
-            <div class="cb-search"><span>Search</span> Neuroinflammation</div>
-            <div class="cb-row"><span class="cb-av"><img src="img/people/patel.jpg" alt=""></span><div class="cb-id"><strong>Dr. K. Patel</strong><span>Johns Hopkins &middot; PET imaging</span></div><span class="mt">Match</span></div>
-            <div class="cb-row"><span class="cb-av"><img src="img/people/reyes.jpg" alt=""></span><div class="cb-id"><strong>Dr. J. Reyes</strong><span>UCSF &middot; Clinical trials</span></div><span class="mt">Match</span></div>
-            <div class="cb-row"><span class="cb-av"><img src="img/people/tan.jpg" alt=""></span><div class="cb-id"><strong>Dr. M. Tan</strong><span>MIT &middot; Microglia</span></div><span class="mt">Match</span></div>
-          </div>
-        </div>
-
-        <!-- Proposal Guides -->
-        <div class="hiw-card">
-          <h3>Proposal Guides</h3>
-          <p class="desc">Every RFP turned into a section-by-section application guide.</p>
-          <div class="mk">
-            <div class="mk-head">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l4 4v16H6z" fill="none" stroke="#ff4227" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h5" stroke="#ff4227" stroke-width="2" stroke-linecap="round"/></svg>
-              <span>R01 Application Guide</span>
+            <!-- AI Proposal Review -->
+            <div class="hiw-card">
+              <h3>AI Proposal Review</h3>
+              <p class="desc">Draft proposals reviewed against funder criteria, before submission.</p>
+              <div class="mk">
+                <div class="mk-head">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1z" fill="#ff4227"/></svg>
+                  <span>Reviewer scorecard</span>
+                </div>
+                <div class="sc-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sc-t">Specific aims clear</span><span class="vd pass">Pass</span></div>
+                <div class="sc-row dim"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="13" rx="3.5" fill="none" stroke="#ff4227" stroke-width="2"/></svg><span class="sc-t">Preliminary data sufficient</span><span class="vd rev">Revise</span></div>
+                <div class="sc-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sc-t">Innovation articulated</span><span class="vd pass">Pass</span></div>
+                <div class="sc-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sc-t">Budget justified</span><span class="vd pass">Pass</span></div>
+              </div>
             </div>
-            <div class="gd-item"><span class="gd-dot on"></span><span class="gd-t">Project Description</span><span class="gd-gen">Generating</span></div>
-            <div class="gd-sub">Outline objectives and methodology</div>
-            <div class="gd-sub">Address intellectual merit and impact</div>
-            <div class="gd-item"><span class="gd-dot"></span><span class="gd-t dim">Budget &amp; Justification</span></div>
-            <div class="gd-item"><span class="gd-dot"></span><span class="gd-t dim">Biosketch</span></div>
           </div>
         </div>
-
-        <!-- AI Proposal Review -->
-        <div class="hiw-card">
-          <h3>AI Proposal Review</h3>
-          <p class="desc">Draft proposals reviewed against funder criteria, before submission.</p>
-          <div class="mk">
-            <div class="mk-head">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1z" fill="#ff4227"/></svg>
-              <span>Reviewer scorecard</span>
-            </div>
-            <div class="sc-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sc-t">Specific aims clear</span><span class="vd pass">Pass</span></div>
-            <div class="sc-row dim"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="13" rx="3.5" fill="none" stroke="#ff4227" stroke-width="2"/></svg><span class="sc-t">Preliminary data sufficient</span><span class="vd rev">Revise</span></div>
-            <div class="sc-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sc-t">Innovation articulated</span><span class="vd pass">Pass</span></div>
-            <div class="sc-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sc-t">Budget justified</span><span class="vd pass">Pass</span></div>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -1190,7 +1281,7 @@
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
       <div class="eyebrow">05 <span class="muted">/ The admin backend</span></div>
-      <div class="lead-layout">
+      <div class="lead-layout ad-layout">
         <div class="lead-copy">
           <h2 class="headline" style="font-size: clamp(30px, 3.3vw, 50px); max-width: 16ch;">
             One backend to run the whole operation.
@@ -1201,83 +1292,43 @@
           <ul class="lead-list">
             <li><strong>Analytics:</strong> agent activity, faculty engagement, pipeline health, and submission trends.</li>
             <li><strong>Project management:</strong> track every proposal by stage, owner, and deadline.</li>
-            <li><strong>Faculty directory:</strong> living profiles that capture what each researcher actually works on.</li>
+            <li><strong>Onboarding:</strong> see who has joined, who still needs a profile, and nudge them in one click.</li>
           </ul>
         </div>
-        <div class="admin">
-          <div class="admin-bar">
-            <span class="dots"><i></i><i></i><i></i></span>
-            <span class="admin-title">Atom &middot; Admin backend</span>
-            <span class="admin-chip">University-wide</span>
-          </div>
-          <div class="admin-body">
-            <!-- Analytics region -->
-            <div class="admin-section">
-              <div class="sec-head"><span class="sec-label">Analytics</span><span class="sec-meta">Last 180 days</span></div>
-              <div class="admin-split">
-                <div class="chart-wrap">
-                  <div class="ct"><span>Weekly engagement</span></div>
-                  <svg viewBox="0 0 320 78" preserveAspectRatio="none" aria-hidden="true">
-                    <path d="M0,60 L29,56 L58,61 L87,49 L116,51 L145,42 L174,45 L203,35 L232,38 L261,28 L290,24 L320,18 L320,78 L0,78 Z" fill="#ff4227" fill-opacity="0.08"/>
-                    <path d="M0,60 L29,56 L58,61 L87,49 L116,51 L145,42 L174,45 L203,35 L232,38 L261,28 L290,24 L320,18" fill="none" stroke="#ff4227" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </div>
-                <div class="kpi-grid">
-                  <div class="kpi"><div class="v">68%</div><div class="l">Profiles engaged</div></div>
-                  <div class="kpi"><div class="v">12.4k</div><div class="l">Grant views</div></div>
-                  <div class="kpi"><div class="v">3,180</div><div class="l">AI chats</div></div>
-                  <div class="kpi"><div class="v accent">+51%</div><div class="l">Daily active</div></div>
-                </div>
+        <div class="ad">
+          <div class="ad-inner">
+            <h3 class="ad-title">Atom University</h3>
+            <div class="ad-kpis">
+              <div class="ad-kpi"><span class="ad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M18 14.3c2.2.7 3.5 2.8 3.5 5.7"/></svg></span><div><div class="ad-k">Researchers</div><div class="ad-v"><b>425</b> &middot; 1 joined this week</div></div></div>
+              <div class="ad-kpi"><span class="ad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h6"/></svg></span><div><div class="ad-k">Proposals</div><div class="ad-v"><b>49 in progress</b> &middot; 16 due this month</div></div></div>
+              <div class="ad-kpi"><span class="ad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="2"/></svg></span><div><div class="ad-k">New strong fits</div><div class="ad-v"><b>3 grants</b> &middot; for 1 researcher this week</div></div></div>
+              <div class="ad-kpi"><span class="ad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l2 2 3-3.5"/><path d="M3 15l2 2 3-3.5"/><path d="M12 6.5h9"/><path d="M12 12h9"/><path d="M12 17.5h9"/></svg></span><div><div class="ad-k">Onboarding</div><div class="ad-v"><b>Kickoff Call</b> &middot; 1 of 16 done</div></div></div>
+              <div class="ad-kpi"><span class="ad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4"/><path d="M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4"/><path d="M8.5 20.5h7"/><path d="M10 17h4v3.5h-4z"/></svg></span><div><div class="ad-k">Wins</div><div class="ad-v"><b>7 proposals completed this week</b></div></div></div>
+              <div class="ad-kpi"><span class="ad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg></span><div><div class="ad-k">Saved grants</div><div class="ad-v"><b>315 saved this week</b> &middot; $2.6B in awards</div></div></div>
+            </div>
+            <div class="ad-cols">
+              <div class="ad-panel">
+                <div class="ad-ph">Set Up Your Team <svg viewBox="0 0 24 24" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div>
+                <div class="ad-row"><span class="txt"><b>5</b>joined this month</span><span class="ad-avs"><i>PR</i><i>NI</i><i>NH</i><i class="n">+2</i></span><span class="ad-act">Send a Welcome</span></div>
+                <div class="ad-row"><span class="txt"><b>1</b>with an incomplete profile</span><span class="ad-avs"><i>PP</i></span><span class="ad-act">Finish Profiles</span></div>
+                <div class="ad-row"><span class="txt"><b>410</b>without research interests</span><span class="ad-avs"><i>ZJ</i><i>ZI</i><i>ZH</i><i class="n">+407</i></span><span class="ad-act">Add Interests</span></div>
+                <div class="ad-row"><span class="txt"><b>68</b>never signed in</span><span class="ad-avs"><i>ZG</i><i>ZF</i><i>ZC</i><i class="n">+65</i></span><span class="ad-act">Resend Invites</span></div>
+              </div>
+              <div class="ad-panel">
+                <div class="ad-ph"><span>Researchers <span class="m">30d</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div>
+                <div class="ad-big"><strong>314</strong> active <span class="ad-up">&#8599; +2%</span></div>
+                <svg class="ad-area" viewBox="0 0 320 100" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M0.0,16.9 C1.8,17.5 7.1,20.3 10.7,20.5 C14.2,20.8 17.8,18.3 21.3,18.4 C24.9,18.6 28.4,20.7 32.0,21.2 C35.6,21.8 39.1,10.4 42.7,21.5 C46.2,32.6 49.8,76.5 53.3,87.6 C56.9,98.7 60.4,98.5 64.0,87.9 C67.6,77.3 71.1,35.9 74.7,24.0 C78.2,12.2 81.8,18.3 85.3,17.1 C88.9,15.9 92.4,15.3 96.0,16.8 C99.6,18.3 103.1,25.5 106.7,25.9 C110.2,26.4 113.8,10.1 117.3,19.6 C120.9,29.1 124.4,72.1 128.0,83.0 C131.6,93.9 135.1,95.4 138.7,85.1 C142.2,74.9 145.8,33.2 149.3,21.7 C152.9,10.1 156.4,15.8 160.0,15.8 C163.6,15.8 167.1,20.2 170.7,21.6 C174.2,23.1 177.8,24.6 181.3,24.4 C184.9,24.2 188.4,10.4 192.0,20.3 C195.6,30.1 199.1,72.9 202.7,83.6 C206.2,94.2 209.8,95.4 213.3,84.0 C216.9,72.5 220.4,24.9 224.0,14.8 C227.6,4.6 231.1,22.0 234.7,23.1 C238.2,24.2 241.8,22.0 245.3,21.1 C248.9,20.2 252.4,18.7 256.0,17.6 C259.6,16.5 263.1,3.5 266.7,14.4 C270.2,25.2 273.8,71.0 277.3,82.8 C280.9,94.6 284.4,95.2 288.0,85.2 C291.6,75.1 295.1,32.7 298.7,22.6 C302.2,12.5 305.8,24.6 309.3,24.5 C312.9,24.5 318.2,22.9 320.0,22.6 L320,100 L0,100 Z" fill="#ff4227" fill-opacity="0.14"/>
+                  <path d="M0.0,16.9 C1.8,17.5 7.1,20.3 10.7,20.5 C14.2,20.8 17.8,18.3 21.3,18.4 C24.9,18.6 28.4,20.7 32.0,21.2 C35.6,21.8 39.1,10.4 42.7,21.5 C46.2,32.6 49.8,76.5 53.3,87.6 C56.9,98.7 60.4,98.5 64.0,87.9 C67.6,77.3 71.1,35.9 74.7,24.0 C78.2,12.2 81.8,18.3 85.3,17.1 C88.9,15.9 92.4,15.3 96.0,16.8 C99.6,18.3 103.1,25.5 106.7,25.9 C110.2,26.4 113.8,10.1 117.3,19.6 C120.9,29.1 124.4,72.1 128.0,83.0 C131.6,93.9 135.1,95.4 138.7,85.1 C142.2,74.9 145.8,33.2 149.3,21.7 C152.9,10.1 156.4,15.8 160.0,15.8 C163.6,15.8 167.1,20.2 170.7,21.6 C174.2,23.1 177.8,24.6 181.3,24.4 C184.9,24.2 188.4,10.4 192.0,20.3 C195.6,30.1 199.1,72.9 202.7,83.6 C206.2,94.2 209.8,95.4 213.3,84.0 C216.9,72.5 220.4,24.9 224.0,14.8 C227.6,4.6 231.1,22.0 234.7,23.1 C238.2,24.2 241.8,22.0 245.3,21.1 C248.9,20.2 252.4,18.7 256.0,17.6 C259.6,16.5 263.1,3.5 266.7,14.4 C270.2,25.2 273.8,71.0 277.3,82.8 C280.9,94.6 284.4,95.2 288.0,85.2 C291.6,75.1 295.1,32.7 298.7,22.6 C302.2,12.5 305.8,24.6 309.3,24.5 C312.9,24.5 318.2,22.9 320.0,22.6" fill="none" stroke="#ff4227" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+                </svg>
               </div>
             </div>
-            <!-- Project management region -->
-            <div class="admin-section">
-              <div class="sec-head"><span class="sec-label">Project management</span><span class="sec-meta">38 active proposals</span></div>
-              <div class="pm-board">
-                <div class="pm-col">
-                  <div class="col-h"><span class="nm">To Do</span><span class="cnt">11</span></div>
-                  <div class="pm-card">
-                    <div class="pm-title">R01 Microglial dynamics</div>
-                    <div class="meta"><span class="owner"><img src="img/people/m45.jpg" alt=""></span><span class="due">Jun 18</span></div>
-                  </div>
-                  <div class="pm-card">
-                    <div class="pm-title">Neural imaging methods</div>
-                    <div class="meta"><span class="owner"><img src="img/people/w68.jpg" alt=""></span><span class="due">Jun 24</span></div>
-                  </div>
-                </div>
-                <div class="pm-col">
-                  <div class="col-h"><span class="nm">Drafting</span><span class="cnt">9</span></div>
-                  <div class="pm-card">
-                    <div class="pm-title">CDMRP TBI biomarkers</div>
-                    <div class="meta"><span class="owner"><img src="img/people/tan.jpg" alt=""></span><span class="due">Jun 12</span></div>
-                  </div>
-                  <div class="pm-card">
-                    <div class="pm-title">R21 Synaptic plasticity</div>
-                    <div class="meta"><span class="owner"><img src="img/people/reyes.jpg" alt=""></span><span class="due">Jun 20</span></div>
-                  </div>
-                </div>
-                <div class="pm-col">
-                  <div class="col-h"><span class="nm">Review</span><span class="cnt">7</span></div>
-                  <div class="pm-card">
-                    <div class="pm-title">Quantum sensing array</div>
-                    <div class="meta"><span class="owner"><img src="img/people/patel.jpg" alt=""></span><span class="due">Jun 15</span></div>
-                  </div>
-                  <div class="pm-card">
-                    <div class="pm-title">CAREER: glial signaling</div>
-                    <div class="meta"><span class="owner"><img src="img/people/w33.jpg" alt=""></span><span class="due">Jun 19</span></div>
-                  </div>
-                </div>
-                <div class="pm-col">
-                  <div class="col-h"><span class="nm">Submitted</span><span class="cnt">11</span></div>
-                  <div class="pm-card">
-                    <div class="pm-title">Microgravity neurobiology</div>
-                    <div class="meta"><span class="owner"><img src="img/people/grace.jpg" alt=""></span><span class="due">Jun 09</span></div>
-                  </div>
-                  <div class="pm-card">
-                    <div class="pm-title">Stroke recovery trial</div>
-                    <div class="meta"><span class="owner"><img src="img/people/m12.jpg" alt=""></span><span class="due">Jun 06</span></div>
-                  </div>
-                </div>
+            <div class="ad-panel">
+              <div class="ad-ph"><span>Grants <span class="m">30d</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div>
+              <div class="ad-sparks">
+                <div class="ad-sp"><div class="l">Grant Visits</div><div class="n">4,402</div><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,9.0 C1.1,9.1 4.4,9.4 6.7,9.6 C8.9,9.7 11.1,9.7 13.3,9.8 C15.6,10.0 17.8,10.6 20.0,10.5 C22.2,10.5 24.4,6.0 26.7,9.6 C28.9,13.1 31.1,27.7 33.3,31.8 C35.6,35.8 37.8,37.9 40.0,33.9 C42.2,30.0 44.4,12.1 46.7,8.2 C48.9,4.3 51.1,10.4 53.3,10.5 C55.6,10.7 57.8,9.1 60.0,9.1 C62.2,9.1 64.4,10.8 66.7,10.3 C68.9,9.9 71.1,2.8 73.3,6.5 C75.6,10.3 77.8,28.4 80.0,32.9 C82.2,37.4 84.4,37.5 86.7,33.4 C88.9,29.4 91.1,12.7 93.3,8.6 C95.6,4.5 97.8,9.2 100.0,8.8 C102.2,8.3 104.4,6.3 106.7,6.1 C108.9,5.8 111.1,6.8 113.3,7.0 C115.6,7.3 117.8,3.2 120.0,7.3 C122.2,11.5 124.4,27.7 126.7,31.8 C128.9,35.9 131.1,36.3 133.3,32.2 C135.6,28.0 137.8,10.5 140.0,6.8 C142.2,3.0 144.4,9.8 146.7,9.8 C148.9,9.8 151.1,6.8 153.3,6.7 C155.6,6.5 157.8,9.0 160.0,9.0 C162.2,9.0 164.4,2.4 166.7,6.6 C168.9,10.8 171.1,29.8 173.3,34.0 C175.6,38.2 177.8,36.4 180.0,31.9 C182.2,27.4 184.4,11.2 186.7,7.0 C188.9,2.9 191.1,6.4 193.3,7.0 C195.6,7.7 198.9,10.1 200.0,10.7" fill="none" stroke="#ff4227" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></div>
+                <div class="ad-sp"><div class="l">Searches</div><div class="n">2,223</div><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,7.1 C1.1,7.7 4.4,10.7 6.7,10.6 C8.9,10.5 11.1,6.8 13.3,6.6 C15.6,6.4 17.8,9.4 20.0,9.4 C22.2,9.4 24.4,2.4 26.7,6.4 C28.9,10.4 31.1,29.2 33.3,33.4 C35.6,37.6 37.8,36.0 40.0,31.6 C42.2,27.2 44.4,10.8 46.7,7.0 C48.9,3.3 51.1,8.9 53.3,9.1 C55.6,9.3 57.8,8.4 60.0,8.2 C62.2,8.1 64.4,8.1 66.7,8.2 C68.9,8.2 71.1,4.1 73.3,8.4 C75.6,12.6 77.8,29.6 80.0,33.5 C82.2,37.5 84.4,36.5 86.7,32.0 C88.9,27.5 91.1,10.6 93.3,6.4 C95.6,2.3 97.8,7.2 100.0,7.1 C102.2,7.1 104.4,6.1 106.7,6.1 C108.9,6.1 111.1,7.0 113.3,7.3 C115.6,7.6 117.8,3.9 120.0,8.0 C122.2,12.0 124.4,27.6 126.7,31.8 C128.9,36.0 131.1,37.3 133.3,33.1 C135.6,28.9 137.8,10.9 140.0,6.5 C142.2,2.2 144.4,6.5 146.7,7.2 C148.9,7.9 151.1,10.9 153.3,10.8 C155.6,10.6 157.8,6.6 160.0,6.3 C162.2,6.0 164.4,4.5 166.7,9.0 C168.9,13.4 171.1,29.2 173.3,33.1 C175.6,37.0 177.8,36.7 180.0,32.4 C182.2,28.2 184.4,11.5 186.7,7.6 C188.9,3.8 191.1,9.2 193.3,9.3 C195.6,9.4 198.9,8.5 200.0,8.4" fill="none" stroke="#ff4227" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></div>
+                <div class="ad-sp"><div class="l">Favorited</div><div class="n">1,267</div><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,8.2 C1.1,8.3 4.4,8.3 6.7,8.7 C8.9,9.1 11.1,10.5 13.3,10.4 C15.6,10.4 17.8,8.6 20.0,8.2 C22.2,7.9 24.4,4.4 26.7,8.4 C28.9,12.5 31.1,28.4 33.3,32.6 C35.6,36.8 37.8,37.6 40.0,33.6 C42.2,29.5 44.4,12.5 46.7,8.5 C48.9,4.4 51.1,8.8 53.3,9.0 C55.6,9.2 57.8,10.2 60.0,9.8 C62.2,9.4 64.4,6.8 66.7,6.5 C68.9,6.1 71.1,2.9 73.3,7.5 C75.6,12.0 77.8,29.7 80.0,33.8 C82.2,37.9 84.4,36.1 86.7,32.1 C88.9,28.0 91.1,13.6 93.3,9.3 C95.6,5.0 97.8,6.0 100.0,6.2 C102.2,6.4 104.4,10.0 106.7,10.7 C108.9,11.5 111.1,10.9 113.3,10.6 C115.6,10.4 117.8,5.5 120.0,9.1 C122.2,12.8 124.4,28.4 126.7,32.5 C128.9,36.6 131.1,38.0 133.3,33.6 C135.6,29.2 137.8,10.3 140.0,6.1 C142.2,1.9 144.4,8.5 146.7,8.5 C148.9,8.6 151.1,6.6 153.3,6.3 C155.6,6.0 157.8,6.8 160.0,6.9 C162.2,7.1 164.4,2.7 166.7,7.2 C168.9,11.7 171.1,29.6 173.3,33.9 C175.6,38.2 177.8,37.2 180.0,32.9 C182.2,28.6 184.4,11.9 186.7,8.1 C188.9,4.3 191.1,10.0 193.3,10.0 C195.6,10.1 198.9,8.8 200.0,8.5" fill="none" stroke="#ff4227" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></div>
               </div>
             </div>
           </div>
@@ -1286,48 +1337,82 @@
     </div>
   </section>
 
-  <!-- 07 Case study: University of Memphis -->
-  <section class="slide dark" data-slide="7">
-    <div class="brand"><img src="../assets/newredlogowordmarkwhitehighres.png" alt="Atom Grants"></div>
+  <!-- 07 Research development workflow -->
+  <section class="slide" data-slide="7">
+    <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
-      <div class="eyebrow">06 <span class="muted">/ Case study, University of Memphis</span></div>
-      <h2 class="headline" style="font-size: clamp(36px, 4vw, 56px); max-width: 28ch;">
-        Universities are using Atom to set submission records.
-      </h2>
-      <div class="cs-quote-card">
-        <p class="pull-quote">
-          &ldquo;This fiscal year we have set <span class="accent">records for submissions</span>, and I attribute that to the fact people are engaging with Atom.&rdquo;
-        </p>
-        <div class="pull-attrib-row">
-          <div class="cs-avatar"><img src="img/brian.jpg" alt="Brian Evans"></div>
-          <div class="cs-who">
-            <strong>Brian Evans, PhD</strong>
-            <span>Assistant Director &middot; University of Memphis</span>
+      <div class="eyebrow">06 <span class="muted">/ Research development workflow</span></div>
+      <h2 class="headline wf-head" style="max-width: none;">Turning research development into <em>impact</em></h2>
+      <div class="wf-lanes">
+        <div class="wf-lane">
+          <div class="wf-role"><h3>VP Research</h3><p>Grow funded research output</p><div class="st">Memphis: <b>record submissions</b></div></div>
+          <div class="wf-steps">
+            <div class="wf-step"><div class="wf-chev">Read the funding landscape</div><p>Live view of shifting funder priorities, ahead of peers</p></div>
+            <div class="wf-step"><div class="wf-chev">Review the research pipeline</div><p>Every proposal by college: PI, funder, amount, stage, decision date</p></div>
+            <div class="wf-step"><div class="wf-chev">Measure engagement and ROI</div><p>Active faculty, opens and submissions by department</p></div>
+            <div class="wf-step"><div class="wf-chev">Report on excellence metrics</div><p>Leadership report instantly; spot lagging units early</p></div>
+          </div>
+        </div>
+        <div class="wf-lane">
+          <div class="wf-role"><h3>Research office</h3><p>Reach every PI and hit every deadline</p><div class="st"><b>600+ PIs</b>, one 5-person team</div></div>
+          <div class="wf-steps">
+            <div class="wf-step"><div class="wf-chev">Build every profile</div><p>A research profile auto-built for every PI, no forms to fill</p></div>
+            <div class="wf-step"><div class="wf-chev">Promote opportunities</div><p>A personalized weekly digest to every PI, eligibility checked, plus limited-submission alerts</p></div>
+            <div class="wf-step"><div class="wf-chev">Proposal development</div><p>RFP checklists, document and budget drafts, and deadline tracking</p></div>
+            <div class="wf-step"><div class="wf-chev">Track to award</div><p>Proposal board tracks to award; routing, pre and post-award stay in your eRA</p></div>
+          </div>
+        </div>
+        <div class="wf-lane">
+          <div class="wf-role"><h3>Researchers and PIs</h3><p>Find fundable, eligible grants and get help developing the proposal</p><div class="st"><b>78%</b> weekly digest open rate</div></div>
+          <div class="wf-steps">
+            <div class="wf-step"><div class="wf-chev">Find eligible grants</div><p>Daily AI match across 30k+ funders; institution and career eligibility checked</p></div>
+            <div class="wf-step"><div class="wf-chev">Track timelines</div><p>Favorites, plus alerts when a deadline or status changes</p></div>
+            <div class="wf-step"><div class="wf-chev">Start the application</div><p>A shared workspace to build the proposal, with help from AI and your research office</p></div>
+            <div class="wf-step"><div class="wf-chev">Get an AI review</div><p>An AI reviewer critiques your draft before you submit</p></div>
           </div>
         </div>
       </div>
-      <div class="stat-row">
-        <div class="stat">
-          <div class="v">600+</div>
-          <div class="l">Faculty engaged across the university in one year.</div>
-        </div>
-        <div class="stat">
-          <div class="v">10&times;</div>
-          <div class="l">Lift in faculty engagement vs. prior platform.</div>
-        </div>
-        <div class="stat">
-          <div class="v">Record</div>
-          <div class="l">Year for proposal submissions at Memphis.</div>
-        </div>
-      </div>
+      <div class="wf-source">Source: atomgrants.com Discovery and Solutions pages; case studies from Memphis, USF, NDSU and Denver Health.</div>
     </div>
   </section>
 
-  <!-- 08 Next steps & Q&A -->
+  <!-- 08 Case studies: Memphis, MTSU, Denver Health -->
   <section class="slide" data-slide="8">
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
-      <div class="eyebrow">07 <span class="muted">/ Next steps</span></div>
+      <div class="eyebrow">07 <span class="muted">/ Case studies</span></div>
+      <h2 class="headline" style="font-size: clamp(34px, 3.7vw, 56px); max-width: 32ch;">
+        Broader engagement has translated into <span class="accent">more proposal submissions</span>.
+      </h2>
+      <div class="cs3">
+        <div class="cs3-card">
+          <div class="cs3-logo"><img src="img/logos/memphis.png" alt="University of Memphis"></div>
+          <div class="cs3-big">2&times;</div>
+          <p class="cs3-desc">proposal submissions in one year, a record that included NSF and NIH</p>
+          <div class="cs3-subs"><div class="cs3-sub"><div class="v">10&times;</div><div class="l">more faculty using grant search</div></div><div class="cs3-sub"><div class="v">98%</div><div class="l">of invited researchers active</div></div></div>
+        </div>
+        <div class="cs3-card">
+          <div class="cs3-logo"><img class="tall" src="img/logos/mtsu.png" alt="Middle Tennessee State University"></div>
+          <div class="cs3-big">+45%</div>
+          <p class="cs3-desc">more proposals than the previous year, within one fiscal year</p>
+          <div class="cs3-subs"><div class="cs3-sub"><div class="v">+30%</div><div class="l">more new PIs asking for proposal help</div></div><div class="cs3-sub"><div class="v">5+</div><div class="l">eligible calls waiting in every account</div></div></div>
+        </div>
+        <div class="cs3-card">
+          <div class="cs3-logo"><img src="img/logos/denverhealth.png" alt="Denver Health"></div>
+          <div class="cs3-big">800%</div>
+          <p class="cs3-desc">increase in grant engagement after switching from Pivot-RP</p>
+          <div class="cs3-subs"><div class="cs3-sub"><div class="v">13 &rarr; 1,000</div><div class="l">researchers on the platform</div></div><div class="cs3-sub"><div class="v">4&times;</div><div class="l">more opportunities viewed</div></div></div>
+        </div>
+      </div>
+      <div class="cs3-foot">Full case studies at atomgrants.com/case-studies.</div>
+    </div>
+  </section>
+
+  <!-- 09 Next steps & Q&A -->
+  <section class="slide" data-slide="9">
+    <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
+    <div class="content-wrap">
+      <div class="eyebrow">08 <span class="muted">/ Next steps</span></div>
       <h2 class="headline" style="font-size: clamp(38px, 4.4vw, 66px); max-width: 28ch;">
         Let&rsquo;s book a demo, on the<br>things you care about most.
       </h2>
