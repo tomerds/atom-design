@@ -11,7 +11,7 @@
     03 The challenge ........ Four challenges partner institutions described
     04 A different category . Teammate, not a search tool (+ partner quote)
     05 Our approach ......... How Atom addresses each challenge: previous approach vs with Atom
-    06 How it works ......... One platform panel: journey track + Grant Discovery / Collaborators / Proposal Development visuals
+    06 How it works ......... One platform panel: journey track + digest / collaborator network / checklist visuals
     07 Grant Discovery ...... Automated Profiles, Grant Discovery, Eligibility Checks (mini product mocks)
     08 Collaborators ........ Collaborator Identification (mock)
     09 Proposal Development . Proposal Guides, AI Proposal Review (mocks)
@@ -975,11 +975,6 @@
     .pl-viz .sk { display: block; height: clamp(7px, 0.6vw, 9px); border-radius: 99px; background: #e3e3e3; }
     .pl-viz .sk.dark { background: #cfcfcf; height: clamp(9px, 0.75vw, 11px); }
     .sk.w45 { width: 45%; } .sk.w50 { width: 50%; } .sk.w55 { width: 55%; } .sk.w65 { width: 65%; } .sk.w70 { width: 70%; } .sk.w80 { width: 80%; }
-    .pv-row { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #ececec; border-radius: 10px; padding: clamp(6px, 0.55vw, 9px) clamp(8px, 0.7vw, 11px); }
-    .pv-row .sk { flex: 0 1 auto; min-width: 0; }
-    .pv-row .pc { margin-left: auto; }
-    .pv-row.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-    .pv-row.dim { opacity: 0.5; }
     .pv-net { padding: 0; }
     .pv-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
     .pv-av { position: absolute; width: clamp(34px, 2.9vw, 46px); height: clamp(34px, 2.9vw, 46px); border-radius: 50%; overflow: hidden; transform: translate(-50%, -50%); box-shadow: 0 0 0 3px #fff, 0 0 0 4px #e3e3e3; background: #ddd; }
@@ -993,11 +988,8 @@
     .pv-chk { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #ececec; border-radius: 10px; padding: clamp(5px, 0.5vw, 8px) clamp(8px, 0.7vw, 11px); }
     .pv-chk svg { width: 15px; height: 15px; flex: none; }
     .pv-chk .vd { margin-left: auto; }
-    .pl-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: clamp(14px, 1.3vw, 20px); }
-    .pl-chips span { font-family: var(--font-body); font-weight: 500; font-size: clamp(11px, 0.85vw, 13px); color: var(--text); background: #fff; border: 1px solid #e3e3e3; border-radius: 999px; padding: 4px 11px; }
-    .pl-base { display: flex; align-items: center; justify-content: center; gap: clamp(12px, 1.1vw, 18px); margin-top: clamp(14px, 1.3vw, 20px); font-family: var(--font-body); font-size: clamp(13px, 1vw, 16px); color: var(--text-muted); }
-    .pl-base img { height: clamp(18px, 1.5vw, 24px); width: auto; }
-    .pl-base-sep { width: 1px; height: 18px; background: #d9d9d9; }
+    .pv-dg { padding: clamp(10px, 0.9vw, 14px); }
+    .pv-dg .mk { margin: 0; }
     .mod-head { display: flex; align-items: center; gap: clamp(14px, 1.4vw, 22px); }
     .mod-head .headline { color: var(--accent); }
     .mod-head .pill { font-family: var(--font-body); font-weight: 600; font-size: clamp(12px, 0.95vw, 15px); color: var(--accent); background: rgba(255,66,39,0.10); border-radius: 999px; padding: 6px 16px; white-space: nowrap; }
@@ -1285,13 +1277,18 @@
           <div class="pl-col">
             <div class="pl-stage">Find funding</div>
             <h3>Grant Discovery</h3>
-            <div class="pl-viz">
-              <div class="pv-row on"><span class="ag on">NIH</span><span class="sk w80"></span><span class="pc on">96%</span></div>
-              <div class="pv-row"><span class="ag">NSF</span><span class="sk w65"></span><span class="pc">91%</span></div>
-              <div class="pv-row"><span class="ag">DOD</span><span class="sk w70"></span><span class="pc">88%</span></div>
-              <div class="pv-row dim"><span class="ag">AHA</span><span class="sk w55"></span><span class="pc">84%</span></div>
+            <div class="pl-viz pv-dg">
+              <div class="mk dg">
+                <div class="mk-head">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="#ff4227" stroke-width="2"/><path d="M4 7.5l8 5.5 8-5.5" fill="none" stroke="#ff4227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Tuesday digest</span>
+                  <span class="sending"><i></i>Sending</span>
+                </div>
+                <div class="dg-sub">For <strong>Dr. Grace Lin</strong> &middot; 3 picks</div>
+                <div class="row"><span class="ag on">NIH</span><span class="gn">R01 Microglial dynamics</span><span class="pc on">96%</span></div>
+                <div class="dg-foot"><span class="dg-count">412 PIs &middot; individual digests</span><span class="dg-auto">Auto-sent &rarr;</span></div>
+              </div>
             </div>
-            <div class="pl-chips"><span>Automated Profiles</span><span>Grant Discovery</span><span>Eligibility Checks</span></div>
           </div>
           <!-- 02 Collaborators -->
           <div class="pl-col">
@@ -1308,7 +1305,6 @@
               <span class="pv-av" style="left:80%; top:83%;"><img src="img/people/w33.jpg" alt=""></span>
               <span class="pv-tag" style="left:84%; top:20%;">Match</span>
             </div>
-            <div class="pl-chips"><span>Collaborator Identification</span></div>
           </div>
           <!-- 03 Proposal Development -->
           <div class="pl-col">
@@ -1321,13 +1317,7 @@
               <div class="pv-chk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sk w55"></span></div>
 <div class="pv-chk rev"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#ff4227" stroke-width="2"/></svg><span class="sk w50"></span><span class="vd rev">Revise</span></div>
             </div>
-            <div class="pl-chips"><span>Proposal Guides</span><span>AI Proposal Review</span></div>
           </div>
-        </div>
-        <div class="pl-base">
-          <img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants">
-          <span class="pl-base-sep"></span>
-          <span>One admin backend for the research office, across all three</span>
         </div>
       </div>
     </div>
