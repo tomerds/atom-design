@@ -1,6 +1,6 @@
 ---
 name: intro-call-deck
-description: Create and personalize the Atom Grants intro / first-call sales deck for a specific prospect institution. Trigger when the user asks to "make an intro deck", "first call deck", "demo deck for [institution]", "customize the intro call deck", "spin up a deck for [University]", or render that deck to PDF. The finalized 10-slide template lives at Intro_Call_Deck/Intro_Call_Deck.html.
+description: Create and personalize the Atom Grants intro / first-call sales deck for a specific prospect institution. Trigger when the user asks to "make an intro deck", "first call deck", "demo deck for [institution]", "customize the intro call deck", "spin up a deck for [University]", or render that deck to PDF. The finalized 13-slide template lives at Intro_Call_Deck/Intro_Call_Deck.html.
 ---
 
 # Intro Call Deck
@@ -14,20 +14,23 @@ The finalized template for Atom Grants' **first-call** deck. This is the deck us
 
 Single self-contained HTML file. Full-viewport slides, presented in-browser (fills whatever window) or exported to a **3:2 (12×8 in) PDF** — a laptop-friendly, less-wide frame. Navigate with arrow keys / Space / click; `f` fullscreen; `#N` deep-links to slide N.
 
-## The 10 slides
+## The 13 slides
 
 1. **Cover** — hero line + co-brand lockup (Atom **x** partner logo) + presenter / date / institution
 2. **Partners** — "Trusted by 80+ research institutions," full-color logo strip + customer quote cards + "and 75+ more"
 3. **The challenge** — "Partner institutions described the same four challenges": low faculty adoption, administrative burden, low-precision search, proposal workload (four numbered soft cards)
 4. **A different category** — "a teammate, not a search tool," with a partner quote
 5. **Our approach** — "How Atom addresses each challenge": six-row table (setup, search, weekly alerts, eligibility, proposals, adoption), previous approach vs a highlighted "With Atom" column. Pairs with slide 3
-6. **How it works** — six product capabilities as website-style cards, each with a mini product mock, in two tinted groups: **Grant Discovery** (Automated Profiles, Grant Discovery, Eligibility Checks; pill "Helps grow pipeline") and **Workspace for Stronger Proposals** (Collaborator Identification, Proposal Guides, AI Proposal Review). Sold as one package — never "modules"
-7. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
-8. **Research development workflow** — "Turning research development into impact": VP Research / research office / researchers lanes, four chevron steps each (ported from `Discovery_Impact_Workflow/`)
-9. **Case studies** — three result cards: Nova Southeastern (430× expected ROI, from the NSU 2026 Impact Report), MTSU (+45%), Denver Health (800%)
-10. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
+6. **How it works** — "One platform, from discovery to submission": three numbered soft cards (Grant Discovery / Collaborators / Proposal Development), each listing its capabilities as chips. Sold as one platform; avoid "modules" in slide copy
+7. **Grant Discovery** — Automated Profiles, Grant Discovery, Eligibility Checks: three cards with mini product mocks; pill "Helps grow pipeline"
+8. **Collaborators** — Collaborator Identification: one wide card, text left, search-results mock right; pill "Builds the teams that win funding"
+9. **Proposal Development** — Proposal Guides, AI Proposal Review: two cards with mocks; pill "Builds the proposals that win funding"
+10. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
+11. **Research development workflow** — "Turning research development into impact": VP Research / research office / researchers lanes, four chevron steps each (ported from `Discovery_Impact_Workflow/`)
+12. **Case studies** — three result cards: Nova Southeastern (430× expected ROI, from the NSU 2026 Impact Report), MTSU (+45%), Denver Health (800%)
+13. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
 
-> Slide order is set in the deck (Partners is slide 2, the admin backend is slide 7). The numbered eyebrows in the HTML count the content slides after the cover.
+> Slide order is set in the deck (Partners is slide 2, the admin backend is slide 10). The numbered eyebrows in the HTML count the content slides after the cover.
 
 ## Personalizing for a prospect
 
