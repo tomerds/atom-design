@@ -1,6 +1,6 @@
 ---
 name: intro-call-deck
-description: Create and personalize the Atom Grants intro / first-call sales deck for a specific prospect institution. Trigger when the user asks to "make an intro deck", "first call deck", "demo deck for [institution]", "customize the intro call deck", "spin up a deck for [University]", or render that deck to PDF. The finalized 9-slide template lives at Intro_Call_Deck/Intro_Call_Deck.html.
+description: Create and personalize the Atom Grants intro / first-call sales deck for a specific prospect institution. Trigger when the user asks to "make an intro deck", "first call deck", "demo deck for [institution]", "customize the intro call deck", "spin up a deck for [University]", or render that deck to PDF. The finalized 10-slide template lives at Intro_Call_Deck/Intro_Call_Deck.html.
 ---
 
 # Intro Call Deck
@@ -14,19 +14,20 @@ The finalized template for Atom Grants' **first-call** deck. This is the deck us
 
 Single self-contained HTML file. Full-viewport slides, presented in-browser (fills whatever window) or exported to a **3:2 (12×8 in) PDF** — a laptop-friendly, less-wide frame. Navigate with arrow keys / Space / click; `f` fullscreen; `#N` deep-links to slide N.
 
-## The 9 slides
+## The 10 slides
 
 1. **Cover** — hero line + co-brand lockup (Atom **x** partner logo) + presenter / date / institution
 2. **Partners** — "Trusted by 80+ research institutions," full-color logo strip + customer quote cards + "and 75+ more"
 3. **The challenge** — "Partner institutions described the same four challenges": low faculty adoption, administrative burden, low-precision search, proposal workload (four numbered soft cards)
 4. **A different category** — "a teammate, not a search tool," with a partner quote
-5. **How it works** — six product capabilities as website-style cards, each with a mini product mock, in two tinted groups: **Grant Discovery** (Automated Profiles, Grant Discovery, Eligibility Checks; pill "Helps grow pipeline") and **Workspace for Stronger Proposals** (Collaborator Identification, Proposal Guides, AI Proposal Review). Sold as one package — never "modules"
-6. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
-7. **Research development workflow** — "Turning research development into impact": VP Research / research office / researchers lanes, four chevron steps each (ported from `Discovery_Impact_Workflow/`)
-8. **Case studies** — three result cards: Nova Southeastern (430× expected ROI, from the NSU 2026 Impact Report), MTSU (+45%), Denver Health (800%)
-9. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
+5. **Our approach** — "How Atom addressed each challenge": six-row table (setup, search, weekly alerts, eligibility, proposals, adoption), previous approach vs a highlighted "With Atom" column. Pairs with slide 3
+6. **How it works** — six product capabilities as website-style cards, each with a mini product mock, in two tinted groups: **Grant Discovery** (Automated Profiles, Grant Discovery, Eligibility Checks; pill "Helps grow pipeline") and **Workspace for Stronger Proposals** (Collaborator Identification, Proposal Guides, AI Proposal Review). Sold as one package — never "modules"
+7. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
+8. **Research development workflow** — "Turning research development into impact": VP Research / research office / researchers lanes, four chevron steps each (ported from `Discovery_Impact_Workflow/`)
+9. **Case studies** — three result cards: Nova Southeastern (430× expected ROI, from the NSU 2026 Impact Report), MTSU (+45%), Denver Health (800%)
+10. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
 
-> Slide order is set in the deck (Partners is slide 2, the admin backend is slide 6). The numbered eyebrows in the HTML count the content slides after the cover.
+> Slide order is set in the deck (Partners is slide 2, the admin backend is slide 7). The numbered eyebrows in the HTML count the content slides after the cover.
 
 ## Personalizing for a prospect
 
@@ -82,7 +83,7 @@ Logo sourcing & prep:
 `personalize.py` does this for you (it's the only render path the script supports). To render an existing HTML manually, capture each slide then merge:
 
 ```bash
-# 1) Step the deck through its 8 slides, capturing each at 2×.
+# 1) Step the deck through its slides, capturing each at 2×.
 #    Navigate via the deck's hash deep-link (#N) so its show() runs — this
 #    updates BOTH the .active slide and the page-number counter. (Toggling the
 #    .active class directly leaves every slide stuck on 1/N.)
