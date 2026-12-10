@@ -20,7 +20,7 @@ Single self-contained HTML file. Full-viewport slides, presented in-browser (fil
 2. **Partners** — "Trusted by 80+ research institutions," full-color logo strip + customer quote cards + "and 75+ more"
 3. **The challenge** — "Partner institutions described the same four challenges": low faculty adoption, administrative burden, low-precision search, proposal workload (four numbered soft cards)
 4. **A different category** — "a teammate, not a search tool," with a partner quote
-5. **Our approach** — "How Atom addressed each challenge": six-row table (setup, search, weekly alerts, eligibility, proposals, adoption), previous approach vs a highlighted "With Atom" column. Pairs with slide 3
+5. **Our approach** — "How Atom addresses each challenge": six-row table (setup, search, weekly alerts, eligibility, proposals, adoption), previous approach vs a highlighted "With Atom" column. Pairs with slide 3
 6. **How it works** — six product capabilities as website-style cards, each with a mini product mock, in two tinted groups: **Grant Discovery** (Automated Profiles, Grant Discovery, Eligibility Checks; pill "Helps grow pipeline") and **Workspace for Stronger Proposals** (Collaborator Identification, Proposal Guides, AI Proposal Review). Sold as one package — never "modules"
 7. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
 8. **Research development workflow** — "Turning research development into impact": VP Research / research office / researchers lanes, four chevron steps each (ported from `Discovery_Impact_Workflow/`)
