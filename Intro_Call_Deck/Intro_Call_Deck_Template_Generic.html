@@ -1114,7 +1114,7 @@
     /* Case studies: dark campus-photo cards */
     .csp { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 1.5vw, 26px); margin-top: clamp(26px, 2.4vw, 40px); }
     .csp-card { position: relative; overflow: hidden; border-radius: 20px; background: #1a1a1a; aspect-ratio: 4 / 4.3; color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(22px, 2vw, 34px); isolation: isolate; }
-    .csp-photo { position: absolute; inset: 0; z-index: -2; background-size: cover; background-position: var(--pos, center); filter: grayscale(100%) contrast(1.05) brightness(0.55); }
+    .csp-photo { position: absolute; inset: -24px; z-index: -2; background-size: cover; background-position: var(--pos, center); filter: grayscale(100%) contrast(1.05) brightness(0.55) blur(6px); }
     .csp-card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0.08) 34%, rgba(0,0,0,0.55) 62%, rgba(0,0,0,0.88) 100%); }
     .csp-logo { height: clamp(38px, 3.4vw, 56px); display: flex; align-items: center; }
     .csp-logo img { height: 100%; width: auto; max-width: 70%; object-fit: contain; object-position: left center; }
