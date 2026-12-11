@@ -1104,9 +1104,11 @@
     .lv-dot svg { width: 62%; height: 62%; }
 
     /* Compliance and IT security */
-    .lead-layout.sec-layout { grid-template-columns: 1fr 0.9fr; align-items: center; }
+    .lead-layout.sec-layout { grid-template-columns: 0.85fr 1.15fr; align-items: center; }
     .sec-panel { background: var(--bg-alt); border: 1px solid #ececec; border-radius: 28px; padding: clamp(32px, 3vw, 52px); display: flex; flex-direction: column; align-items: center; gap: clamp(14px, 1.3vw, 20px); }
-    .sec-panel .seal { width: clamp(240px, 22vw, 360px); height: auto; display: block; }
+    .sec-seals { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 2vw, 36px); width: 100%; }
+    .sec-seal { display: flex; flex-direction: column; align-items: center; gap: clamp(12px, 1.1vw, 18px); }
+    .sec-panel .seal { width: 100%; max-width: 280px; height: auto; display: block; }
     .sec-cap { font-family: var(--font-body); font-weight: 500; font-size: clamp(13px, 1vw, 16px); color: var(--text-muted); }
 
     /* Case studies: dark campus-photo cards */
@@ -1674,6 +1676,8 @@
           </ul>
         </div>
         <div class="sec-panel">
+          <div class="sec-seals">
+            <div class="sec-seal">
           <svg class="seal" viewBox="0 0 400 400" role="img" aria-label="HECVAT compliant">
             <defs>
               <path id="sealTop" d="M 52 200 A 148 148 0 0 1 348 200"/>
@@ -1693,7 +1697,31 @@
             <line x1="158" y1="250" x2="242" y2="250" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
             <text x="200" y="276" font-family="DM Sans, sans-serif" font-weight="500" font-size="21" fill="#fff" text-anchor="middle">Compliant</text>
           </svg>
-          <div class="sec-cap">HECVAT available on request</div>
+              <div class="sec-cap">HECVAT available on request</div>
+            </div>
+            <div class="sec-seal">
+          <svg class="seal" viewBox="0 0 400 400" role="img" aria-label="Funder AI policy compliant">
+            <defs>
+              <path id="seal2Top" d="M 52 200 A 148 148 0 0 1 348 200"/>
+              <path id="seal2Bot" d="M 50 200 A 150 150 0 0 0 350 200"/>
+            </defs>
+            <circle cx="200" cy="200" r="193" fill="#fff" stroke="#ff4227" stroke-width="6"/>
+            <text font-family="DM Sans, sans-serif" font-weight="700" font-size="27" letter-spacing="5" fill="#ff4227" text-anchor="middle"><textPath href="#seal2Top" startOffset="50%">FUNDER AI POLICY</textPath></text>
+            <text font-family="DM Sans, sans-serif" font-weight="700" font-size="30" letter-spacing="6" fill="#ff4227" text-anchor="middle" dominant-baseline="hanging"><textPath href="#seal2Bot" startOffset="50%">COMPLIANT</textPath></text>
+            <path d="M 42 172 A 160 160 0 0 0 42 228" fill="none" stroke="#ff4227" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 358 172 A 160 160 0 0 1 358 228" fill="none" stroke="#ff4227" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="24" cy="200" r="5.5" fill="#ff4227"/>
+            <circle cx="376" cy="200" r="5.5" fill="#ff4227"/>
+            <circle cx="200" cy="200" r="114" fill="#ff4227"/>
+            <path d="M196 110 C198 130 203 137 222 141 C203 145 198 152 196 172 C194 152 189 145 170 141 C189 137 194 130 196 110 Z" fill="#fff"/>
+            <path d="M226 108 C227 116 229 118 236 120 C229 122 227 124 226 132 C225 124 223 122 216 120 C223 118 225 116 226 108 Z" fill="#fff"/>
+            <text x="200" y="234" font-family="DM Sans, sans-serif" font-weight="700" font-size="43" letter-spacing="0.5" fill="#fff" text-anchor="middle">AI</text>
+            <line x1="158" y1="250" x2="242" y2="250" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+            <text x="200" y="276" font-family="DM Sans, sans-serif" font-weight="500" font-size="21" fill="#fff" text-anchor="middle">US funders</text>
+          </svg>
+              <div class="sec-cap">Meets US funder AI policies</div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
