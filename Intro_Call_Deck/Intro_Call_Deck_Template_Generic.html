@@ -1105,11 +1105,11 @@
 
     /* Compliance and IT security */
     .lead-layout.sec-layout { grid-template-columns: 0.85fr 1.15fr; align-items: center; }
-    .sec-panel { background: var(--bg-alt); border: 1px solid #ececec; border-radius: 28px; padding: clamp(32px, 3vw, 52px); display: flex; flex-direction: column; align-items: center; gap: clamp(14px, 1.3vw, 20px); }
-    .sec-seals { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 2vw, 36px); width: 100%; }
+    .sec-panel { background: var(--bg-alt); border: 1px solid #ececec; border-radius: 28px; padding: clamp(28px, 2.6vw, 44px) clamp(20px, 2vw, 34px); display: flex; flex-direction: column; align-items: center; gap: clamp(14px, 1.3vw, 20px); }
+    .sec-seals { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2vw, 36px); width: 100%; }
     .sec-seal { display: flex; flex-direction: column; align-items: center; gap: clamp(12px, 1.1vw, 18px); }
     .sec-panel .seal { width: 100%; max-width: 280px; height: auto; display: block; }
-    .sec-cap { font-family: var(--font-body); font-weight: 500; font-size: clamp(13px, 1vw, 16px); color: var(--text-muted); }
+    .sec-cap { white-space: nowrap; font-family: var(--font-body); font-weight: 500; font-size: clamp(13px, 1vw, 16px); color: var(--text-muted); }
 
     /* Case studies: dark campus-photo cards */
     .csp { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 1.5vw, 26px); margin-top: clamp(26px, 2.4vw, 40px); }
@@ -1673,6 +1673,7 @@
           <ul class="lead-list">
             <li><strong>HECVAT:</strong> our completed Higher Education Community Vendor Assessment Toolkit is available on request.</li>
             <li><strong>Funder AI policies:</strong> all grant data and AI guidance in Atom is compliant with US funder AI policies.</li>
+            <li><strong>Secure enterprise environment:</strong> your institution&rsquo;s data stays in a secure, enterprise-grade environment.</li>
           </ul>
         </div>
         <div class="sec-panel">
@@ -1697,7 +1698,7 @@
             <line x1="158" y1="250" x2="242" y2="250" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
             <text x="200" y="276" font-family="DM Sans, sans-serif" font-weight="500" font-size="21" fill="#fff" text-anchor="middle">Compliant</text>
           </svg>
-              <div class="sec-cap">HECVAT available on request</div>
+              <div class="sec-cap">HECVAT on request</div>
             </div>
             <div class="sec-seal">
           <svg class="seal" viewBox="0 0 400 400" role="img" aria-label="Funder AI policy compliant">
@@ -1719,7 +1720,30 @@
             <line x1="158" y1="250" x2="242" y2="250" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
             <text x="200" y="276" font-family="DM Sans, sans-serif" font-weight="500" font-size="21" fill="#fff" text-anchor="middle">US funders</text>
           </svg>
-              <div class="sec-cap">Meets US funder AI policies</div>
+              <div class="sec-cap">US funder AI policies</div>
+            </div>
+            <div class="sec-seal">
+          <svg class="seal" viewBox="0 0 400 400" role="img" aria-label="Secure enterprise environment">
+            <defs>
+              <path id="seal3Top" d="M 52 200 A 148 148 0 0 1 348 200"/>
+              <path id="seal3Bot" d="M 50 200 A 150 150 0 0 0 350 200"/>
+            </defs>
+            <circle cx="200" cy="200" r="193" fill="#fff" stroke="#ff4227" stroke-width="6"/>
+            <text font-family="DM Sans, sans-serif" font-weight="700" font-size="27" letter-spacing="5" fill="#ff4227" text-anchor="middle"><textPath href="#seal3Top" startOffset="50%">SECURE ENTERPRISE</textPath></text>
+            <text font-family="DM Sans, sans-serif" font-weight="700" font-size="28" letter-spacing="5" fill="#ff4227" text-anchor="middle" dominant-baseline="hanging"><textPath href="#seal3Bot" startOffset="50%">ENVIRONMENT</textPath></text>
+            <path d="M 42 172 A 160 160 0 0 0 42 228" fill="none" stroke="#ff4227" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 358 172 A 160 160 0 0 1 358 228" fill="none" stroke="#ff4227" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="24" cy="200" r="5.5" fill="#ff4227"/>
+            <circle cx="376" cy="200" r="5.5" fill="#ff4227"/>
+            <circle cx="200" cy="200" r="114" fill="#ff4227"/>
+            <path d="M200 106 l34 13 v25 c0 20 -14 35.5 -34 40.5 c-20 -5 -34 -20.5 -34 -40.5 v-25 z" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round"/>
+            <rect x="187" y="142" width="26" height="21" rx="3.5" fill="#fff"/>
+            <path d="M192 142 v-6 a8 8 0 0 1 16 0 v6" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+            <text x="200" y="234" font-family="DM Sans, sans-serif" font-weight="700" font-size="40" letter-spacing="0.5" fill="#fff" text-anchor="middle">Secure</text>
+            <line x1="158" y1="250" x2="242" y2="250" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+            <text x="200" y="276" font-family="DM Sans, sans-serif" font-weight="500" font-size="21" fill="#fff" text-anchor="middle">Enterprise</text>
+          </svg>
+              <div class="sec-cap">Enterprise security</div>
             </div>
           </div>
         </div>
