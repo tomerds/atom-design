@@ -1040,11 +1040,12 @@
 
     /* Collaborators slide: team builder UI */
     .tb { --tb-line: #e9e9ec; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; border: 1px solid #e3e3e3; border-radius: 12px; background: #fff; padding: clamp(14px, 1.3vw, 20px); color: #111; }
-    .tb-head { position: relative; padding-right: 110px; }
+    .tb-head { display: flex; gap: clamp(10px, 0.9vw, 14px); align-items: flex-start; }
+    .tb-logo { flex: none; width: clamp(38px, 3.1vw, 50px); height: clamp(38px, 3.1vw, 50px); border: 1px solid var(--tb-line); border-radius: 9px; display: grid; place-items: center; }
+    .tb-logo img { width: 66%; height: 66%; object-fit: contain; }
     .tb-kicker { font-size: clamp(10px, 0.75vw, 12px); color: #777; }
     .tb-name { font-family: var(--font-title); font-weight: 400; font-size: clamp(18px, 1.5vw, 24px); line-height: 1.1; margin-top: 3px; letter-spacing: -0.01em; }
     .tb-sub { font-size: clamp(10px, 0.75vw, 12px); color: #777; margin-top: 4px; line-height: 1.35; }
-    .tb-start { position: absolute; top: 0; right: 0; font-size: clamp(10px, 0.75vw, 12px); font-weight: 600; color: #fff; background: #111827; border-radius: 6px; padding: 6px 10px; }
     .tb-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; border: 1px solid var(--tb-line); border-radius: 9px; padding: clamp(8px, 0.75vw, 12px) clamp(10px, 0.9vw, 14px); margin-top: clamp(10px, 0.9vw, 14px); }
     .tb-stats .k { display: block; font-size: clamp(9px, 0.68vw, 11px); color: #888; }
     .tb-stats .v { display: block; font-size: clamp(11px, 0.85vw, 13px); font-weight: 600; margin-top: 3px; }
@@ -1461,10 +1462,12 @@
         <figure class="gd2-ui">
           <div class="tb">
             <div class="tb-head">
-              <div class="tb-kicker">Team &middot; National Institutes of Health</div>
-              <div class="tb-name">Cancer Assay Validation Team</div>
-              <div class="tb-sub">Assay Validation of High Quality Markers for Clinical Studies in Cancer (UH2/UH3)</div>
-              <span class="tb-start">Start Proposal</span>
+              <span class="tb-logo"><img src="img/nih.png" alt="NIH"></span>
+              <div>
+                <div class="tb-kicker">Team &middot; National Institutes of Health</div>
+                <div class="tb-name">Cancer Assay Validation Team</div>
+                <div class="tb-sub">Assay Validation of High Quality Markers for Clinical Studies in Cancer (UH2/UH3)</div>
+              </div>
             </div>
             <div class="tb-stats">
               <div><span class="k">Funder deadline</span><span class="v">Feb 8, 2027</span></div>
