@@ -961,10 +961,6 @@
     .pv-dg .mk { margin: 0; }
 
     /* Grant discovery slide: real recommendation card + three points */
-    .gd-title { font-size: clamp(32px, 3.3vw, 54px); max-width: 22ch; }
-    .gd2 { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: clamp(36px, 3.6vw, 64px); align-items: start; margin-top: clamp(26px, 2.4vw, 40px); }
-    .gd2-ui { margin: 0; }
-    .gd2-ui figcaption { font-family: var(--font-body); font-size: clamp(12px, 0.9vw, 14px); color: var(--text-muted); margin-top: 10px; }
     .rc { --rc-font: "Helvetica Neue", Helvetica, Arial, sans-serif; border: 1px solid #e3e3e3; border-radius: 10px; overflow: hidden; background: #fff; font-family: var(--rc-font); }
     .rc-top { background: #f8f9fb; border-bottom: 1px solid #e8e8e8; padding: clamp(14px, 1.3vw, 20px) clamp(16px, 1.5vw, 22px); }
     .rc-tags { display: flex; align-items: center; gap: 6px; }
@@ -980,12 +976,6 @@
     .rc-fit-tag { display: inline-block; font-size: clamp(9px, 0.65vw, 10px); font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #fff; background: #ef4b2f; border-radius: 4px; padding: 3px 6px; }
     .rc-fit p { font-size: clamp(12px, 0.92vw, 14px); line-height: 1.55; color: #222; margin: 8px 0 0; }
     .rc-btn { display: inline-block; margin-top: clamp(12px, 1.1vw, 16px); font-size: clamp(12px, 0.92vw, 14px); font-weight: 700; color: #fff; background: #ef4b2f; border-radius: 5px; padding: 8px 15px; }
-    .gd2-list { display: flex; flex-direction: column; }
-    .gd2-item { display: grid; grid-template-columns: auto 1fr; gap: clamp(16px, 1.6vw, 28px); padding: clamp(16px, 1.5vw, 24px) 0; border-top: 1px solid #e8e8e8; }
-    .gd2-item:first-child { border-top: none; padding-top: 0; }
-    .gd2-num { font-family: var(--font-title); font-weight: 400; font-size: clamp(26px, 2.2vw, 36px); line-height: 1; color: var(--accent); min-width: 1.6em; }
-    .gd2-item h3 { font-family: var(--font-title); font-weight: 400; font-size: clamp(20px, 1.75vw, 28px); line-height: 1.1; margin: 0; }
-    .gd2-item p { font-family: var(--font-body); font-size: clamp(14px, 1.08vw, 17px); line-height: 1.5; color: #333; margin: clamp(6px, 0.6vw, 10px) 0 0; }
 
     /* Collaborators slide: team builder UI */
     .tb { --tb-line: #e9e9ec; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; border: 1px solid #e3e3e3; border-radius: 12px; background: #fff; padding: clamp(14px, 1.3vw, 20px); color: #111; }
@@ -1091,6 +1081,7 @@
     .pr-ask svg { width: 14px; height: 14px; flex: none; }
     .pr-ask span { margin-left: auto; color: #666; }
 
+    .ad-ui > .rc, .ad-ui > .tb, .ad-ui > .pr { border-color: #ececec; border-radius: 16px; }
     /* Admin backend: "Atom University" home dashboard */
     .lead-layout.ad-layout { grid-template-columns: 0.72fr 1.28fr; align-items: center; }
     .ad { background: #f6f6f6; border: 1px solid #ececec; border-radius: 22px; padding: clamp(7px, 0.6vw, 10px); }
@@ -1411,9 +1402,17 @@
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
       <div class="eyebrow">06 <span class="muted">/ Grant discovery</span></div>
-      <h2 class="headline gd-title">The right grants reach every researcher, <span class="accent">without a search</span></h2>
-      <div class="gd2">
-        <figure class="gd2-ui">
+      <div class="lead-layout ad-layout">
+        <div class="lead-copy">
+          <h2 class="headline" style="font-size: clamp(30px, 3.3vw, 50px); max-width: 17ch;">The right grants reach every researcher, <span class="accent">without a search</span></h2>
+          <p class="lede" style="margin-top: clamp(20px, 1.8vw, 30px);">Atom finds the funding for each researcher, so your office stops forwarding lists.</p>
+          <ul class="lead-list">
+            <li><strong>Automated profiles:</strong> built from a name, email and title, and kept current with no forms to fill in.</li>
+            <li><strong>Semantic search and eligibility:</strong> matches on what a researcher actually works on, with every call checked for eligibility.</li>
+            <li><strong>Weekly emails:</strong> each researcher gets a short, ranked list of their best matches, sent automatically.</li>
+          </ul>
+        </div>
+        <div class="ad ad-ui">
           <div class="rc">
             <div class="rc-top">
               <div class="rc-tags"><span class="rc-ag">PCORI</span><span class="rc-amt">$12,000,000</span><span class="rc-match">84% match</span></div>
@@ -1429,30 +1428,6 @@
               <span class="rc-btn">View Grant</span>
             </div>
           </div>
-          <figcaption>A match as it appears in a researcher&rsquo;s weekly email.</figcaption>
-        </figure>
-        <div class="gd2-list">
-          <div class="gd2-item">
-            <div class="gd2-num">01</div>
-            <div>
-              <h3>Profiles that build themselves</h3>
-              <p>Atom builds a profile for every researcher from a name, email and title, then keeps it current. No forms for faculty, no data entry for your office.</p>
-            </div>
-          </div>
-          <div class="gd2-item">
-            <div class="gd2-num">02</div>
-            <div>
-              <h3>Matched on meaning, checked for eligibility</h3>
-              <p>Semantic search matches grants to what a researcher actually works on, not keywords. Every match is checked for eligibility and scored for fit, with a written reason.</p>
-            </div>
-          </div>
-          <div class="gd2-item">
-            <div class="gd2-num">03</div>
-            <div>
-              <h3>Delivered to their inbox</h3>
-              <p>Each researcher gets a short, ranked email of their best matches every week, sent automatically. No logins to remember, no searches to run.</p>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -1463,9 +1438,17 @@
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
       <div class="eyebrow">07 <span class="muted">/ Collaborators</span></div>
-      <h2 class="headline gd-title" style="max-width: none;">Build the team the grant <span class="accent">calls for</span></h2>
-      <div class="gd2">
-        <figure class="gd2-ui">
+      <div class="lead-layout ad-layout">
+        <div class="lead-copy">
+          <h2 class="headline" style="font-size: clamp(30px, 3.3vw, 50px); max-width: 17ch;">Build the team the grant <span class="accent">calls for</span></h2>
+          <p class="lede" style="margin-top: clamp(20px, 1.8vw, 30px);">Find the right people for a proposal, inside your institution and beyond.</p>
+          <ul class="lead-list">
+            <li><strong>AI researcher search:</strong> find internal and external faculty by what they work on, not by job title or keyword.</li>
+            <li><strong>Team matching:</strong> save a team and Atom finds grants that fit its combined expertise.</li>
+            <li><strong>Suggested teams:</strong> start from a grant and Atom lists the roles it needs and who can fill the gaps.</li>
+          </ul>
+        </div>
+        <div class="ad ad-ui">
           <div class="tb">
             <div class="tb-head">
               <span class="tb-logo"><img src="img/nih.png" alt="NIH"></span>
@@ -1498,30 +1481,6 @@
               <div class="tb-role-h"><strong>Medical Oncologist</strong><span class="st op">Open</span></div>
             </div>
           </div>
-          <figcaption>A team Atom suggested from an NIH call, with the roles it read from the solicitation.</figcaption>
-        </figure>
-        <div class="gd2-list">
-          <div class="gd2-item">
-            <div class="gd2-num">01</div>
-            <div>
-              <h3>Search inside and outside your institution</h3>
-              <p>Atom&rsquo;s AI search finds faculty at your institution and beyond by what they actually work on, not by job title or keyword.</p>
-            </div>
-          </div>
-          <div class="gd2-item">
-            <div class="gd2-num">02</div>
-            <div>
-              <h3>Teams that find their own grants</h3>
-              <p>Save a team and Atom matches grants to its combined expertise, so you see the calls the group could win together, not just one PI.</p>
-            </div>
-          </div>
-          <div class="gd2-item">
-            <div class="gd2-num">03</div>
-            <div>
-              <h3>A suggested team for every grant</h3>
-              <p>Start from a grant and Atom reads the call, lists the roles it needs, and suggests people who cover the gaps in your team.</p>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -1532,9 +1491,17 @@
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
       <div class="eyebrow">08 <span class="muted">/ Proposal development</span></div>
-      <h2 class="headline gd-title" style="max-width: none;">Keep every proposal <span class="accent">on track</span></h2>
-      <div class="gd2">
-        <figure class="gd2-ui">
+      <div class="lead-layout ad-layout">
+        <div class="lead-copy">
+          <h2 class="headline" style="font-size: clamp(30px, 3.3vw, 50px); max-width: 17ch;">Keep every proposal <span class="accent">on&nbsp;track</span></h2>
+          <p class="lede" style="margin-top: clamp(20px, 1.8vw, 30px);">Researchers know what to do next, and your office knows where every proposal stands.</p>
+          <ul class="lead-list">
+            <li><strong>Guides and checklists:</strong> every solicitation turned into a step-by-step list of documents, page limits and format rules.</li>
+            <li><strong>Shared workspace:</strong> the whole team works in one place, with automated follow-ups on every deadline.</li>
+            <li><strong>AI review:</strong> each document checked against the RFP before submission, with clear fixes.</li>
+          </ul>
+        </div>
+        <div class="ad ad-ui">
           <div class="pr">
             <div class="pr-top">
               <div class="pr-crumb"><span>Proposals &rsaquo;</span> <strong>NSF Dynamic Language Infrastructure: Documenting Endangered Languages</strong></div>
@@ -1576,30 +1543,6 @@
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-          <figcaption>A proposal&rsquo;s overview: what the reviewer flagged, what is due next, and who is on it.</figcaption>
-        </figure>
-        <div class="gd2-list">
-          <div class="gd2-item">
-            <div class="gd2-num">01</div>
-            <div>
-              <h3>A guide for every call</h3>
-              <p>Atom turns the solicitation into a step-by-step checklist of every document, page limit and format rule, so researchers know exactly what to do.</p>
-            </div>
-          </div>
-          <div class="gd2-item">
-            <div class="gd2-num">02</div>
-            <div>
-              <h3>One workspace for the whole team</h3>
-              <p>The PI, co-investigators and your office work in one place. Atom tracks every internal deadline and sends the follow-ups, so nobody has to chase.</p>
-            </div>
-          </div>
-          <div class="gd2-item">
-            <div class="gd2-num">03</div>
-            <div>
-              <h3>An AI reviewer that knows the RFP</h3>
-              <p>Before submission, Atom checks each document against the solicitation and flags what to fix, while there is still time to fix it.</p>
             </div>
           </div>
         </div>
