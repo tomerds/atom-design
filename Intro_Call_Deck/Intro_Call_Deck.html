@@ -16,7 +16,7 @@
     08 Collaborators ........ Team-builder UI (roles read from a call) + AI search / team grant matching / suggested teams
     09 Proposal Development . proposal overview UI + guides, shared workspace, AI review
     10 The admin backend .... "Atom University" home dashboard (KPIs, team setup, activity charts)
-    11 Workflow ............. Research development to impact: VP Research / research office / PIs lanes
+    11 Every level .......... leadership / research office / PIs x the four parts of Atom, plus funder AI compliance
     12 Case studies ......... Nova Southeastern (expected ROI), MTSU, Denver Health: grayscale campus-photo cards
     13 Next steps & Q&A ..... Steer to the full demo + contact
 
@@ -1084,6 +1084,27 @@
     .lead-layout.ad-layout.ad-narrow { grid-template-columns: 0.9fr 1.1fr; }
     .ad-narrow .rc { zoom: 1.12; }
     .ad-ui > .rc, .ad-ui > .tb, .ad-ui > .pr { border-color: #ececec; border-radius: 16px; }
+    /* Every level of the institution: audience x module grid */
+    .lv-head { font-size: clamp(32px, 3.4vw, 52px); max-width: none; }
+    .lv { margin-top: clamp(24px, 2.2vw, 36px); border: 1px solid #e8e8e8; border-radius: 20px; overflow: hidden; }
+    .lv-row { display: grid; grid-template-columns: 1.9fr repeat(4, 1fr); align-items: center; padding: clamp(16px, 1.5vw, 24px) clamp(22px, 2vw, 32px); }
+    .lv-row + .lv-row { border-top: 1px solid #ececec; }
+    .lv-top { background: var(--bg-alt); padding-top: clamp(12px, 1.1vw, 16px); padding-bottom: clamp(12px, 1.1vw, 16px); }
+    .lv-mod { font-family: var(--font-body); font-weight: 600; font-size: clamp(12px, 0.95vw, 15px); color: var(--text); text-align: center; }
+    .lv-role { display: flex; align-items: center; gap: clamp(14px, 1.3vw, 20px); }
+    .lv-ic { flex: none; width: clamp(40px, 3.3vw, 52px); height: clamp(40px, 3.3vw, 52px); border-radius: 12px; background: rgba(255,66,39,0.08); display: grid; place-items: center; }
+    .lv-ic svg { width: 52%; height: 52%; }
+    .lv-role h3 { font-family: var(--font-title); font-weight: 400; font-size: clamp(20px, 1.75vw, 28px); line-height: 1.1; margin: 0; }
+    .lv-role p { font-family: var(--font-body); font-size: clamp(13px, 1vw, 16px); color: var(--text-muted); margin: 4px 0 0; }
+    .lv-cell { display: grid; place-items: center; }
+    .lv-dot { width: clamp(26px, 2.1vw, 32px); height: clamp(26px, 2.1vw, 32px); border-radius: 50%; display: grid; place-items: center; }
+    .lv-dot:not(.on)::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #d9d9d9; }
+    .lv-dot.on { background: var(--accent); border: none; }
+    .lv-dot svg { width: 62%; height: 62%; }
+    .lv-comp { display: flex; align-items: center; gap: clamp(14px, 1.3vw, 20px); margin-top: clamp(14px, 1.3vw, 20px); padding: clamp(14px, 1.3vw, 20px) clamp(22px, 2vw, 32px); background: var(--bg-alt); border: 1px solid #ececec; border-radius: 20px; }
+    .lv-comp strong { display: block; font-family: var(--font-title); font-weight: 400; font-size: clamp(18px, 1.55vw, 25px); line-height: 1.15; }
+    .lv-comp span:not(.lv-ic) { display: block; font-family: var(--font-body); font-size: clamp(13px, 1vw, 16px); color: var(--text-muted); margin-top: 3px; }
+
     /* Case studies: dark campus-photo cards */
     .csp { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 1.5vw, 26px); margin-top: clamp(26px, 2.4vw, 40px); }
     .csp-card { position: relative; overflow: hidden; border-radius: 20px; background: #1a1a1a; aspect-ratio: 4 / 4.3; color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(22px, 2vw, 34px); isolation: isolate; }
@@ -1136,26 +1157,6 @@
     .ad-sp svg { width: 100%; height: clamp(20px, 1.8vw, 28px); display: block; }
 
     /* Research development workflow (three lanes) */
-    .wf-head { font-size: clamp(30px, 3vw, 46px); margin-bottom: clamp(14px, 1.3vw, 22px); }
-    .wf-head em { font-style: normal; color: var(--accent); }
-    .wf-lanes { display: flex; flex-direction: column; gap: clamp(10px, 0.9vw, 14px); }
-    .wf-lane { display: grid; grid-template-columns: clamp(200px, 17vw, 290px) 1fr; gap: clamp(12px, 1.1vw, 18px); }
-    .wf-lane + .wf-lane { border-top: 1px solid #e8e8e8; padding-top: clamp(10px, 0.9vw, 14px); }
-    .wf-role { border: 1px solid #e8e8e8; border-radius: 16px; padding: clamp(12px, 1.1vw, 18px) clamp(14px, 1.3vw, 22px); display: flex; flex-direction: column; }
-    .wf-role h3 { font-size: clamp(17px, 1.5vw, 23px); line-height: 1.15; margin-bottom: 5px; }
-    .wf-role p { font-family: var(--font-body); font-size: clamp(12px, 0.95vw, 15px); line-height: 1.4; color: var(--rule-strong); margin: 0; }
-    .wf-role .st { margin-top: auto; padding-top: 10px; font-family: var(--font-body); font-size: clamp(12px, 0.95vw, 15px); line-height: 1.35; font-weight: 700; }
-    .wf-role .st b { color: var(--accent); }
-    .wf-steps { display: grid; grid-template-columns: repeat(4, 1fr); }
-    .wf-step { display: flex; flex-direction: column; min-width: 0; }
-    .wf-chev { height: clamp(44px, 3.8vw, 60px); display: flex; align-items: center; justify-content: center; padding: 0 30px 0 34px; text-align: center; font-family: var(--font-body); font-size: clamp(12px, 1vw, 16px); font-weight: 700; line-height: 1.2; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 50%, calc(100% - 18px) 100%, 0 100%, 18px 50%); margin-right: -14px; }
-    .wf-step:first-child .wf-chev { clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 50%, calc(100% - 18px) 100%, 0 100%); border-radius: 12px 0 0 12px; padding-left: 22px; }
-    .wf-step:nth-child(1) .wf-chev { background: #fff3f1; }
-    .wf-step:nth-child(2) .wf-chev { background: #ffe3de; }
-    .wf-step:nth-child(3) .wf-chev { background: #ffcfc6; }
-    .wf-step:last-child .wf-chev { background: #ffb8ab; margin-right: 0; }
-    .wf-step p { padding: clamp(7px, 0.7vw, 11px) 14px 0 16px; font-family: var(--font-body); font-size: clamp(11px, 0.9vw, 14.5px); line-height: 1.4; color: var(--rule-strong); text-align: center; margin: 0; }
-    .wf-source { margin-top: clamp(10px, 1vw, 16px); font-family: var(--font-body); font-size: clamp(10px, 0.8vw, 12px); color: #8a8a8a; }
 
     /* Print */
     @media print {
@@ -1621,42 +1622,46 @@
     </div>
   </section>
 
-  <!-- 07 Research development workflow -->
+  <!-- 11 Every level of the institution -->
   <section class="slide" data-slide="11">
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
-      <div class="eyebrow">10 <span class="muted">/ Research development workflow</span></div>
-      <h2 class="headline wf-head" style="max-width: none;">Turning research development into <em>impact</em></h2>
-      <div class="wf-lanes">
-        <div class="wf-lane">
-          <div class="wf-role"><h3>VP Research</h3><p>Grow funded research output</p><div class="st">NSU: <b>430&times; expected return</b> in year one</div></div>
-          <div class="wf-steps">
-            <div class="wf-step"><div class="wf-chev">Read the funding landscape</div><p>Live view of shifting funder priorities, ahead of peers</p></div>
-            <div class="wf-step"><div class="wf-chev">Review the research pipeline</div><p>Every proposal by college: PI, funder, amount, stage, decision date</p></div>
-            <div class="wf-step"><div class="wf-chev">Measure engagement and ROI</div><p>Active faculty, opens and submissions by department</p></div>
-            <div class="wf-step"><div class="wf-chev">Report on excellence metrics</div><p>Leadership report instantly; spot lagging units early</p></div>
-          </div>
+      <div class="eyebrow">10 <span class="muted">/ Across the institution</span></div>
+      <h2 class="headline lv-head">Built for <span class="accent">every level</span> of your institution</h2>
+      <div class="lv">
+        <div class="lv-row lv-top">
+          <div></div>
+          <div class="lv-mod">Grant Discovery</div>
+          <div class="lv-mod">Collaborators</div>
+          <div class="lv-mod">Proposal Development</div>
+          <div class="lv-mod">Admin backend</div>
         </div>
-        <div class="wf-lane">
-          <div class="wf-role"><h3>Research office</h3><p>Reach every PI and hit every deadline</p><div class="st">MTSU: <b>+30% more new PIs</b> asking for proposal help</div></div>
-          <div class="wf-steps">
-            <div class="wf-step"><div class="wf-chev">Build every profile</div><p>A research profile auto-built for every PI, no forms to fill</p></div>
-            <div class="wf-step"><div class="wf-chev">Promote opportunities</div><p>A personalized weekly digest to every PI, eligibility checked, plus limited-submission alerts</p></div>
-            <div class="wf-step"><div class="wf-chev">Proposal development</div><p>RFP checklists, document and budget drafts, and deadline tracking</p></div>
-            <div class="wf-step"><div class="wf-chev">Track to award</div><p>Proposal board tracks to award; routing, pre and post-award stay in your eRA</p></div>
-          </div>
+        <div class="lv-row">
+          <div class="lv-role"><span class="lv-ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ff4227" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10M19 21V10M9 21v-6h6v6M2.5 10L12 4l9.5 6"/></svg></span><div><h3>University leadership</h3><p>See the strategic impact of research funding</p></div></div>
+          <div class="lv-cell"><span class="lv-dot"></span></div>
+          <div class="lv-cell"><span class="lv-dot"></span></div>
+          <div class="lv-cell"><span class="lv-dot"></span></div>
+          <div class="lv-cell"><span class="lv-dot on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
         </div>
-        <div class="wf-lane">
-          <div class="wf-role"><h3>Researchers and PIs</h3><p>Find fundable, eligible grants and get help developing the proposal</p><div class="st">Denver Health: <b>4&times; more opportunities</b> viewed</div></div>
-          <div class="wf-steps">
-            <div class="wf-step"><div class="wf-chev">Find eligible grants</div><p>Daily AI match across 30k+ funders; institution and career eligibility checked</p></div>
-            <div class="wf-step"><div class="wf-chev">Track timelines</div><p>Favorites, plus alerts when a deadline or status changes</p></div>
-            <div class="wf-step"><div class="wf-chev">Start the application</div><p>A shared workspace to build the proposal, with help from AI and your research office</p></div>
-            <div class="wf-step"><div class="wf-chev">Get an AI review</div><p>An AI reviewer critiques your draft before you submit</p></div>
-          </div>
+        <div class="lv-row">
+          <div class="lv-role"><span class="lv-ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ff4227" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg></span><div><h3>Research office</h3><p>Run the funding workflow end to end</p></div></div>
+          <div class="lv-cell"><span class="lv-dot on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <div class="lv-cell"><span class="lv-dot on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <div class="lv-cell"><span class="lv-dot on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <div class="lv-cell"><span class="lv-dot on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        </div>
+        <div class="lv-row">
+          <div class="lv-role"><span class="lv-ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ff4227" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6"/></svg></span><div><h3>PIs and faculty</h3><p>Find grants, build teams and apply</p></div></div>
+          <div class="lv-cell"><span class="lv-dot on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <div class="lv-cell"><span class="lv-dot on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <div class="lv-cell"><span class="lv-dot on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.6 3.6L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          <div class="lv-cell"><span class="lv-dot"></span></div>
         </div>
       </div>
-      <div class="wf-source">Source: atomgrants.com Discovery and Solutions pages; case studies from Nova Southeastern, MTSU and Denver Health.</div>
+      <div class="lv-comp">
+        <span class="lv-ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ff4227" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8"/></svg></span>
+        <div><strong>Compliant with US funder AI policies</strong><span>Covers all grant data and AI guidance in Atom</span></div>
+      </div>
     </div>
   </section>
 
