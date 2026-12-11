@@ -26,7 +26,6 @@ Single self-contained HTML file. Full-viewport slides, presented in-browser (fil
 8. **Collaborators**: eyebrow "Collaborators", title "Build the team the grant **calls for**". Left: lede + bullets (AI researcher search, Team matching, Suggested teams). Right: the team-builder screen (NIH logo tile, deadline/roles/people strip, "Who the grant needs" roles) in the gray glass frame. Demo people only, never real researchers from screenshots
 9. **Proposal Development**: eyebrow "Proposal development", title "Keep every proposal **on track**". Left: lede + bullets (Guides and checklists, Shared workspace, AI review). Right: the proposal Overview screen (In Review status, tabs, Needs attention flags, Coming up deadlines, Submission at a glance) in the gray glass frame. Monograms of demo people only
 10. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
-
 11. **Research development workflow** — "Turning research development into impact": VP Research / research office / researchers lanes, four chevron steps each (ported from `Discovery_Impact_Workflow/`)
 12. **Case studies** — three result cards: Nova Southeastern (430× expected ROI, from the NSU 2026 Impact Report), MTSU (+45%), Denver Health (800%)
 13. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
