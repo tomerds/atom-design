@@ -1084,6 +1084,23 @@
     .lead-layout.ad-layout.ad-narrow { grid-template-columns: 0.9fr 1.1fr; }
     .ad-narrow .rc { zoom: 1.12; }
     .ad-ui > .rc, .ad-ui > .tb, .ad-ui > .pr { border-color: #ececec; border-radius: 16px; }
+    /* Case studies v2: dark campus-photo cards */
+    .csp { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 1.5vw, 26px); margin-top: clamp(26px, 2.4vw, 40px); }
+    .csp-card { position: relative; overflow: hidden; border-radius: 20px; background: #1a1a1a; aspect-ratio: 4 / 4.3; color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(22px, 2vw, 34px); isolation: isolate; }
+    .csp-photo { position: absolute; inset: 0; z-index: -2; background-size: cover; background-position: var(--pos, center); filter: grayscale(100%) contrast(1.05) brightness(0.55); }
+    .csp-card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0.08) 34%, rgba(0,0,0,0.55) 62%, rgba(0,0,0,0.88) 100%); }
+    .csp-logo { height: clamp(38px, 3.4vw, 56px); display: flex; align-items: center; }
+    .csp-logo img { height: 100%; width: auto; max-width: 70%; object-fit: contain; object-position: left center; }
+    .csp-logo img.w { filter: brightness(0) invert(1); }
+    .csp-logo img.wide { height: 82%; }
+    .csp-big { font-family: var(--font-title); font-weight: 400; font-size: clamp(54px, 5.4vw, 92px); line-height: 0.95; letter-spacing: -0.02em; }
+    .csp-desc { font-family: var(--font-body); font-size: clamp(14px, 1.08vw, 17px); line-height: 1.4; color: rgba(255,255,255,0.82); margin: clamp(8px, 0.8vw, 12px) 0 0; max-width: 28ch; min-height: 2.8em; }
+    .csp-subs { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(14px, 1.3vw, 22px); margin-top: clamp(16px, 1.5vw, 24px); padding-top: clamp(14px, 1.3vw, 20px); border-top: 1px solid rgba(255,255,255,0.22); }
+    .csp-sub .v { font-family: var(--font-title); font-weight: 400; font-size: clamp(20px, 1.8vw, 30px); line-height: 1; }
+    .csp-sub .l { font-family: var(--font-body); font-size: clamp(11px, 0.85vw, 13px); line-height: 1.35; color: rgba(255,255,255,0.66); margin-top: 6px; min-height: 2.7em; }
+    .csp-foot { display: flex; justify-content: space-between; gap: 20px; font-family: var(--font-body); font-size: clamp(11px, 0.85vw, 13px); color: var(--text-muted); margin-top: clamp(12px, 1.1vw, 18px); }
+    .csp-foot .cr { font-size: 0.85em; color: #aaa; }
+
     /* Admin backend: "Atom University" home dashboard */
     .lead-layout.ad-layout { grid-template-columns: 0.72fr 1.28fr; align-items: center; }
     .ad { background: #f6f6f6; border: 1px solid #ececec; border-radius: 22px; padding: clamp(7px, 0.6vw, 10px); }
@@ -1684,8 +1701,49 @@
     </div>
   </section>
 
-  <!-- 09 Next steps & Q&A -->
+  <!-- 12b Case studies, photo-card version -->
   <section class="slide" data-slide="13">
+    <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
+    <div class="content-wrap">
+      <div class="eyebrow">11 <span class="muted">/ Case studies</span></div>
+      <h2 class="headline" style="font-size: clamp(34px, 3.7vw, 56px); max-width: 32ch;">
+        Broader engagement has translated into <span class="accent">more proposal submissions</span>
+      </h2>
+      <div class="csp">
+        <div class="csp-card">
+          <div class="csp-photo" style="background-image: url('img/cs/nsu_campus.jpg'); --pos: 45% center;"></div>
+          <div class="csp-logo"><img src="img/cs/nsu_logo_white.png" alt="Nova Southeastern University"></div>
+          <div>
+            <div class="csp-big">430&times;</div>
+            <p class="csp-desc">expected return on the first year, from the proposals Atom surfaced</p>
+            <div class="csp-subs"><div class="csp-sub"><div class="v">9.7&times;</div><div class="l">more active faculty than Pivot</div></div><div class="csp-sub"><div class="v">17</div><div class="l">proposals built on grants Atom found</div></div></div>
+          </div>
+        </div>
+        <div class="csp-card">
+          <div class="csp-photo" style="background-image: url('img/cs/mtsu_campus.jpg'); --pos: 42% center;"></div>
+          <div class="csp-logo"><img class="w" src="img/logos/mtsu.png" alt="Middle Tennessee State University"></div>
+          <div>
+            <div class="csp-big">+45%</div>
+            <p class="csp-desc">more proposals than the previous year, within one fiscal year</p>
+            <div class="csp-subs"><div class="csp-sub"><div class="v">+30%</div><div class="l">more new PIs asking for proposal help</div></div><div class="csp-sub"><div class="v">5+</div><div class="l">eligible calls waiting in every account</div></div></div>
+          </div>
+        </div>
+        <div class="csp-card">
+          <div class="csp-photo" style="background-image: url('img/cs/denverhealth_campus.jpg'); --pos: 52% center;"></div>
+          <div class="csp-logo"><img class="w wide" src="img/logos/denverhealth.png" alt="Denver Health"></div>
+          <div>
+            <div class="csp-big">800%</div>
+            <p class="csp-desc">increase in grant engagement after switching from Pivot-RP</p>
+            <div class="csp-subs"><div class="csp-sub"><div class="v">13 &rarr; 1,000</div><div class="l">researchers on the platform</div></div><div class="csp-sub"><div class="v">4&times;</div><div class="l">more opportunities viewed</div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="csp-foot"><span>Full case studies at atomgrants.com/case-studies.</span><span class="cr">Photos: Wikimedia Commons (CC BY-SA 3.0, public domain)</span></div>
+    </div>
+  </section>
+
+  <!-- 09 Next steps & Q&A -->
+  <section class="slide" data-slide="14">
     <div class="brand"><img src="../assets/newredlogowordmarkhighres.png" alt="Atom Grants"></div>
     <div class="content-wrap">
       <div class="eyebrow">12 <span class="muted">/ Next steps</span></div>
