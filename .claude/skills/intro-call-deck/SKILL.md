@@ -1,6 +1,6 @@
 ---
 name: intro-call-deck
-description: Create and personalize the Atom Grants intro / first-call sales deck for a specific prospect institution. Trigger when the user asks to "make an intro deck", "first call deck", "demo deck for [institution]", "customize the intro call deck", "spin up a deck for [University]", or render that deck to PDF. The finalized 13-slide template lives at Intro_Call_Deck/Intro_Call_Deck.html.
+description: Create and personalize the Atom Grants intro / first-call sales deck for a specific prospect institution. Trigger when the user asks to "make an intro deck", "first call deck", "demo deck for [institution]", "customize the intro call deck", "spin up a deck for [University]", or render that deck to PDF. The finalized 14-slide template lives at Intro_Call_Deck/Intro_Call_Deck.html.
 ---
 
 # Intro Call Deck
@@ -14,7 +14,7 @@ The finalized template for Atom Grants' **first-call** deck. This is the deck us
 
 Single self-contained HTML file. Full-viewport slides, presented in-browser (fills whatever window) or exported to a **3:2 (12×8 in) PDF** — a laptop-friendly, less-wide frame. Navigate with arrow keys / Space / click; `f` fullscreen; `#N` deep-links to slide N.
 
-## The 13 slides
+## The 14 slides
 
 1. **Cover** — hero line + co-brand lockup (Atom **x** partner logo) + presenter / date / institution
 2. **Partners** — "Trusted by 80+ research institutions," full-color logo strip + customer quote cards + "and 75+ more"
@@ -26,9 +26,10 @@ Single self-contained HTML file. Full-viewport slides, presented in-browser (fil
 8. **Collaborators**: eyebrow "Collaborators", title "Build the team the grant calls for". Left: lede + bullets (AI researcher search, Team matching, Suggested teams). Right: the team-builder screen (NIH logo tile, deadline/roles/people strip, "Who the grant needs" roles) in the gray glass frame. Demo people only, never real researchers from screenshots
 9. **Proposal Development**: eyebrow "Proposal development", title "Keep every proposal on track". Left: lede + bullets (Guides and checklists, Shared workspace, AI review). Right: the proposal Overview screen (In Review status, tabs, Needs attention flags, Coming up deadlines, Submission at a glance) in the gray glass frame. Monograms of demo people only
 10. **The admin backend** — a recreated "Atom University" home dashboard: six KPI tiles, Set Up Your Team, Researchers 30d chart, Grants 30d sparklines (show when leadership is on the call)
-11. **Across the institution** — "Built for **every level** of your institution": a grid of the three audiences (University leadership, Research office, PIs and faculty; icon + one short line each) against the four parts of Atom (Grant Discovery, Collaborators, Proposal Development, Admin backend), accent check where a group uses that part, small gray dot where it does not. Below it, one strip: "Compliant with US funder AI policies". Message from Igor: one platform for all three levels, each using different parts, all funder-AI-policy compliant. Keep text minimal
-12. **Case studies** — title "More engagement means **more funding**" (accent on "more funding"); three dark cards on grayscale campus photos (`img/cs/`, from Wikimedia Commons) with the partner logo in white, a big white headline figure, description, and two smaller stats: Nova Southeastern (430× expected ROI, from the NSU 2026 Impact Report), MTSU (+45%), Denver Health (800%)
-13. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
+11. **Across the institution** — "Built for **every level** of your institution": a grid of the three audiences (University leadership, Research office, PIs and faculty; icon + one short line each) against the four parts of Atom (Grant Discovery, Collaborators, Proposal Development, Admin backend), accent check where a group uses that part, small gray dot where it does not. Message from Igor: one platform for all three levels, each using different parts. Keep text minimal
+12. **Compliance and security** — "Ready for your **IT and compliance review**": admin-backend layout (copy left: lede + two bullets, HECVAT available on request and US funder AI policy compliance) with an accent-red HECVAT seal (inline SVG) in a soft gray panel on the right
+13. **Case studies** — title "More engagement means **more funding**" (accent on "more funding"); three dark cards on grayscale campus photos (`img/cs/`, from Wikimedia Commons) with the partner logo in white, a big white headline figure, description, and two smaller stats: Nova Southeastern (430× expected ROI, from the NSU 2026 Impact Report), MTSU (+45%), Denver Health (800%)
+14. **Next steps & Q&A** — steer to the full demo, focused on what they care about most
 
 Slides 7 to 10 share one layout: copy left (`.lead-layout.ad-layout` → `.lead-copy` with headline, lede, `ul.lead-list`) and the product UI right inside the gray glass frame `.ad` (UI cards sit directly inside `.ad.ad-ui`). Keep any new product slide in that format.
 
